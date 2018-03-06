@@ -15,7 +15,9 @@
 ### Configuration
 ### Pluggable Backends
 * Django ORM
-* Alchemy
+* SQLAlchemy
+* Elasticsearch
+* OGR
 ### Pluggable HTTP APIs
 * Flask and its derivatives
   * Vanilla
