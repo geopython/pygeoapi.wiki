@@ -25,3 +25,4 @@
   * [Connexion](https://github.com/zalando/connexion)
 * [Django Rest Framework](https://github.com/encode/django-rest-framework)
 * [Api Star](https://github.com/encode/apistar)
+* [Falcon](https://github.com/falconry/falcon)
