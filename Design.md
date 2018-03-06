@@ -10,7 +10,6 @@
  * [pystac](https://github.com/raster-foundry/pystac)
 ## Requirements
 	- python 3
-	- python 2?
 ## Design
 ### Configuration
 ### Pluggable Backends
