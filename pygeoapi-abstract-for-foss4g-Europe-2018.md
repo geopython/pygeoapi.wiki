@@ -26,5 +26,5 @@ SpatialTemporal Asset Catalog (STAC)[5] is being develop parallel to WFS3.0 it i
 - Jorge Samuel Mendes de Jesus (Geocat B.V. jorge.dejesus@geocat.net)
 - Tom Kralidis ()
 - Matthew Perry (MapBox)
-- Angelos Tzotsos ()
+- Angelos Tzotsos (Open Source Geospatial Foundation tzotsos@osgeo.org)
 - Norman Barker
