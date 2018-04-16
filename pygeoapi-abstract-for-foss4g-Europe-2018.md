@@ -13,11 +13,11 @@ PyGeoAPI follows a clear separation structure with a view, provider/plugin and e
 
 SpatialTemporal Asset Catalog (STAC)[5] is being develop parallel to WFS3.0 it intends standardize the how geospatial assets are exposed online and queried, this catalog is mainly oriented for satellite imagery where  we can have a simple file base json or a REST based catalogue that can respond to queries
 
-[1] https://github.com/opengeospatial/WFS_FES
-[2] https://en.wikipedia.org/wiki/Representational_state_transfer
-[3] https://www.openapis.org/
-[4] https://github.com/geopython/pygeoapi
-[5] https://github.com/radiantearth/stac-spec
+- [1] https://github.com/opengeospatial/WFS_FES
+- [2] https://en.wikipedia.org/wiki/Representational_state_transfer
+- [3] https://www.openapis.org/
+- [4] https://github.com/geopython/pygeoapi
+- [5] https://github.com/radiantearth/stac-spec
 
 
 
