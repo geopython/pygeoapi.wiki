@@ -11,11 +11,20 @@ Currently WFS3.0[1] is being being developed using a more agile approach based o
 
 PyGeoAPI follows a clear separation structure with a view, provider/plugin and entrance module. The view approach allows easy integration with other frameworks like Django. The provider module assures connectivity between PyGeoAPI and data sources like CSV, Sqlite  and ElasticSearch, its modularity and simplicity is key for new developments  
 
+SpatialTemporal Asset Catalog (STAC)[5] is being develop parallel to WFS3.0 it intends standardize the how geospatial assets are exposed online and queried, this catalog is mainly oriented for satellite imagery where  we can have a simple file base json or a REST based catalogue that can respond to queries
+
+[1] https://github.com/opengeospatial/WFS_FES
+[2] https://en.wikipedia.org/wiki/Representational_state_transfer
+[3] https://www.openapis.org/
+[4] https://github.com/geopython/pygeoapi
+[5] https://github.com/radiantearth/stac-spec
+
+
 
 # Authors affiliation
 
-Jorge Samuel Mendes de Jesus (Geocat B.V. jorge.dejesus@geocat.net)
-Tom Kralidis ()
-Matthew Perry (MapBox)
-Angelos Tzotsos ()
-Norman Barker
+- Jorge Samuel Mendes de Jesus (Geocat B.V. jorge.dejesus@geocat.net)
+- Tom Kralidis ()
+- Matthew Perry (MapBox)
+- Angelos Tzotsos ()
+- Norman Barker
