@@ -1,12 +1,12 @@
 # Search Engine Optimization
 
-OGC Api Features adds html as one of the main encodings. Html facilitates discoverability of datasets and features in search engines. This page acts as a hub for findings related to search engine optimisation.
+OGC API Features adds HTML as one of the main encodings. HTML facilitates discoverability of datasets and features in search engines. This page acts as a hub for findings related to search engine optimisation.
 
-We have explicitely registered demo.pygeoapi.io at some of the search engines to investigate the crawling behaviour.
+We have explicitly registered demo.pygeoapi.io at some of the search engines to investigate the crawling behaviour.
 
 # Schema.org
 
-We have added schema.org/dataset annotations to the index pages. Using these annotations, search engines are able to detect that the api exposes datasets. Which makes the datasets discoverable via for example google dataset search.
+We have added schema.org/dataset annotations to the index pages. Using these annotations, search engines are able to detect that the API exposes datasets. This makes the datasets discoverable via (for example) Google dataset search.
 
 # Steps involved in registering site
 
