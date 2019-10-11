@@ -5,7 +5,7 @@ Website | https://pygeoapi.io (runs https://github.com/geopython/pygeoapi.io) vi
 Read the Docs | https://pygeoapi.readthedocs.io (CNAME from https://docs.pygeoapi.io) | @jorgejesus, @justb4, @tomkralidis
 Demo Server | https://demo.pygeoapi.io (runs https://github.com/geopython/demo.pygeoapi.io) via [hetzner.de](https://www.hetzner.de) | @justb4
 Source Code Management, wiki, issues | https://github.com/geopython/pygeoapi | @pygeoapi-team
-Continuous Integration | http://travis-ci.org/#!/geopython/pygeoapi | @tomkralidis
+Continuous Integration | https://travis-ci.org/#!/geopython/pygeoapi | @tomkralidis
 Mailing List | https://lists.osgeo.org/mailman/listinfo/pygeoapi via OSGeo | @kalxas
 Gitter |  https://gitter.im/geopython/pygeoapi | @tomkralidis
 UbuntuGIS Packaging | https://launchpad.net/~ubuntugis/+archive/ubuntu/ubuntugis-unstable/+packages?field.name_filter=pygeoapi&field.status_filter=published&field.series_filter= | @kalxas
