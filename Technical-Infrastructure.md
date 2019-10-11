@@ -1,0 +1,13 @@
+Component | Details | Project Contact
+--- | --- | ---
+Domain Name Registration / DNS | [https://www.dynadot.com](https://www.dynadot.com/domain/whois.html?domain=pygeoapi.io) | @tomkralidis
+Website | https://pygeoapi.io (runs https://github.com/geopython/pygeoapi.io) via GitHub pages | @tomkralidis
+Read the Docs | https://pygeoapi.readthedocs.io (CNAME from https://docs.pygeoapi.io) | @jorgejesus, @justb4, @tomkralidis
+Demo Server | https://demo.pygeoapi.io (runs https://github.com/geopython/demo.pygeoapi.io) via ??) | @justb4
+Source Code Management, wiki, issues | https://github.com/geopython/pygeoapi | @pygeoapi-team
+Continuous Integration | http://travis-ci.org/#!/geopython/pygeoapi | @tomkralidis
+Mailing List | https://lists.osgeo.org/mailman/listinfo/pygeoapi via OSGeo | @kalxas
+Gitter |  https://gitter.im/geopython/pygeoapi | @tomkralidis
+UbuntuGIS Packaging | https://launchpad.net/~ubuntugis/+archive/ubuntu/ubuntugis-unstable/+packages?field.name_filter=pygeoapi&field.status_filter=published&field.series_filter= | @kalxas
+PyPI | https://pypi.python.org/pypi/pygeoapi | @tomkralidis
+Open Hub| https://www.openhub.net/p/pygeoapi | @tomkralidis
