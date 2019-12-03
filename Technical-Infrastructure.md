@@ -9,5 +9,6 @@ Continuous Integration | https://travis-ci.org/#!/geopython/pygeoapi | @tomkrali
 Mailing List | https://lists.osgeo.org/mailman/listinfo/pygeoapi via OSGeo | @kalxas
 Gitter |  https://gitter.im/geopython/pygeoapi | @tomkralidis
 UbuntuGIS Packaging | https://launchpad.net/~ubuntugis/+archive/ubuntu/ubuntugis-unstable/+packages?field.name_filter=pygeoapi&field.status_filter=published&field.series_filter= | @kalxas
+Stack Overflow | https://stackoverflow.com/questions/tagged/pygeoapi | @isedwards
 PyPI | https://pypi.python.org/pypi/pygeoapi | @tomkralidis
 Open Hub| https://www.openhub.net/p/pygeoapi | @tomkralidis
