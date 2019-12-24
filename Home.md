@@ -1,3 +1,5 @@
 Welcome to the pygeoapi wiki!
 
-[Design](Design)
+* [Meetings](Meetings)
+
+* [Design](Design)
