@@ -45,3 +45,29 @@ Release to PyPI:
 python3 setup.py sdist bdist_wheel --universal
 twine upload dist/*
 ```
+
+#### Step 4
+Create Docker Image on DockerHub for release/tag (you'll need permission for that repo on DockerHub):
+
+* Go to [pygeoapi DockerHub Builds Page](https://hub.docker.com/repository/docker/geopython/pygeoapi/builds).
+* Press the blue button "Configure Automated Builds"
+* Under "Build Rules" press the '+' button
+* In new build rule choose: *Source Type* `tag` and fill-in new tag `x.y.z` in *Source* and *Docker Tag* columns
+* Disable toggle *Build Caching* in last column
+* Press the button *Save* (*Save and Build* will build **all** tagged Images!)
+* Press the button *Trigger Build*
+* Inspect the build progress (may take up to 15 mins!) on [builds](https://hub.docker.com/repository/docker/geopython/pygeoapi/builds)
+
+#### Step 5
+
+Upgrade `stable` version of `pygeoapi` on [demo.pygeoapi.io/stable](https://demo.pygeoapi.io/stable). Not automated yet!
+Requires changes within the [demo.pygeoapi.io GH repo](https://github.com/geopython/demo.pygeoapi.io) and the demo server:
+
+* edit/commit/push [docker-compose file](https://github.com/geopython/demo.pygeoapi.io/blob/master/services/pygeoapi_stable/docker-compose.yml): set new version tag `x.y.z` of `image: geopython/pygeoapi: x.y.z`
+* login with admin account on demo server `demo.pygeoapi.io`
+* `cd git`
+* pull changes on server: `./refresh-git.sh`
+* no rebuild needed, only possible changes in [local.config.yml](https://github.com/geopython/demo.pygeoapi.io/blob/master/services/pygeoapi_stable/local.config.yml) if config-conventions have changed
+* restart: 
+  * `cd git/services/pygeoapi_stable`
+  * restart: `./stop.sh`then `./start.sh`    
