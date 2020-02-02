@@ -1,5 +1,9 @@
 ## pygeoapi Meetings
 
+### PSC Meetings
+pygeoapi Program Steering Committee (PSC): [link](https://pygeoapi.io/community/psc/).
+Meeting notes:
+ 
 > Note: list order is date descending
 - [2020-02-03](Meetings-2020-02-03)
 - [2020-01-13](Meetings-2020-01-13)
