@@ -1,7 +1,10 @@
+# Notes
+
+All amounts are in USD
 
 # Request
 
-January 2020: as an OSGeo Community Project, pygeoapi requests 1000 USD for 2020, to cover:
+January 2020: as an OSGeo Community Project, pygeoapi requests 1000 for 2020, to cover:
 
 - marketing material: 400
 - demo hosting: 100
@@ -9,7 +12,9 @@ January 2020: as an OSGeo Community Project, pygeoapi requests 1000 USD for 2020
 
 # Allocation
 
-January 2020: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2020#Community_Projects)
+January 2020: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2020#Community_Projects) of 500
 
 # Actual
-- January 2020: [stickers](https://www.loomio.org/d/QpcomW7s/approve-pygeoapi-sticker-funding): 190 USD
+- January 2020: [stickers](https://lists.osgeo.org/pipermail/pygeoapi/2020-January/000074.html): 190
+- February 2020: 2019 hosting costs: 42
+
