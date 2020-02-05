@@ -16,5 +16,8 @@ Ideas
 4. Enhanced support for sensor/timeseries-data:
    * support time-based queries: range, aggregations, etc
    * PostgreSQL Provider: performance PoC with both PostGIS and [TimescaleDB](https://www.timescale.com/) for large (1 Million+) spatiotemporal datasets
+
+5. Support for data modification, i.e. "Transactions", i.e. Create, Update, Delete service operations 
+
   
  
