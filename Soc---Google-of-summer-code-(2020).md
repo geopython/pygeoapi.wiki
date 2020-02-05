@@ -9,5 +9,5 @@ Ideas
 
 1. Implementation of CQL feature filtering. CQL (Common Query Language) is a query language design to filter features. Currently PygeoAPI lack this feature 
 
-2.Test implementation of underdevelopment services like (processing service, map/raster service) in pygeopai code base   
+2. Test implementation of underdevelopment services like (processing service, map/raster service) in pygeopai code base   
  
