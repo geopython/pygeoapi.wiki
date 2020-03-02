@@ -12,3 +12,5 @@ This is a project related account there for no personal opinions, politics, or t
 - Geopython sibling project retwitt
 - Conferences
 - OsGEO and OGC announcements 
+
+Twitter account and content has to follow project's [Code of Conduct](https://github.com/geopython/pygeoapi/blob/master/CODE_OF_CONDUCT.md)
