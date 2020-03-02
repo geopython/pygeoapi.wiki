@@ -7,3 +7,4 @@ Welcome to the pygeoapi wiki!
 * [Release Management](ReleaseManagement)
 * [Design](Design)
 * [Technical Infrastructure](Technical-Infrastructure)
+* [Twitter account](TwitterAccount)
