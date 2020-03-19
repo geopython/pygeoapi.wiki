@@ -18,7 +18,7 @@ Major channel of communication is Gitter and the pygeoapi room: [here](https://g
 
 **Please contact us on the channel**
 
-For direct contact related to SoC2020 you can contact Jorge de Jesus on [twitter](https://twitter.com/JMendesDeJesus), [github](https://github.com/jorgejesus/)
+For direct contact related to SoC2020 you can contact Jorge Mendes de Jesus on [twitter](https://twitter.com/JMendesDeJesus), [github](https://github.com/jorgejesus/)
 
 Student Proposal
 ================
@@ -64,7 +64,7 @@ IMPORTANT: Based on you application it make asked for you to do a simple task/te
 
 Send application to the following contact point:   
 
-Jorge de Jesus on [twitter](https://twitter.com/JMendesDeJesus), [github](https://github.com/jorgejesus/), in gitter pygeoapi room contact @jorgejesus
+Jorge Mendes de Jesus on [twitter](https://twitter.com/JMendesDeJesus), [github](https://github.com/jorgejesus/), in gitter pygeoapi room contact @jorgejesus
 
 
 #### Application procedure
@@ -95,7 +95,7 @@ Ideas
 
 ### Mentors
 
-- Jorge de Jesus (co-mentors under consideration) 
+- Jorge Mendes de Jesus (co-mentors under consideration) 
 
 ### Deadlines
 GSOC deadlines are [here](https://developers.google.com/open-source/gsoc/timeline)
