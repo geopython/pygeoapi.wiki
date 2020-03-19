@@ -8,3 +8,5 @@ Welcome to the pygeoapi wiki!
 * [Design](Design)
 * [Technical Infrastructure](Technical-Infrastructure)
 * [Twitter account](TwitterAccount)
+
+* [Google Summer of Code 2020](https://github.com/geopython/pygeoapi/wiki/Soc---Google-of-summer-code-(2020))
