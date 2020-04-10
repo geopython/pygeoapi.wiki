@@ -5,6 +5,7 @@ Welcome to the pygeoapi wiki!
 * [Budget](Budget)
 
 * [Release Management](ReleaseManagement)
+* [OGC Compliance](OGCCompliance)
 * [Design](Design)
 * [Technical Infrastructure](Technical-Infrastructure)
 * [Twitter account](TwitterAccount)
