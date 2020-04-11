@@ -4,6 +4,7 @@ Current pygeoapi official account is: https://twitter.com/pygeoapi
 
 # Tweet and Retweet policies
 
+- password shared by @tomkralidis with members of PSC
 - project related account
 - no personal opinions, politics
 - topics of the scope of interest of project
