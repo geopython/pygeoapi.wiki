@@ -2,6 +2,7 @@ Component | Details | Project Contact
 --- | --- | ---
 Domain Name Registration / DNS | [https://www.dynadot.com](https://www.dynadot.com/domain/whois.html?domain=pygeoapi.io) | @tomkralidis
 Website | https://pygeoapi.io (runs https://github.com/geopython/pygeoapi.io) via GitHub pages | @tomkralidis
+Twitter | https://twitter.com/pygeoapi | PSC
 Read the Docs | https://pygeoapi.readthedocs.io (CNAME from https://docs.pygeoapi.io) | @jorgejesus, @justb4, @tomkralidis
 Demo Server | https://demo.pygeoapi.io (runs https://github.com/geopython/demo.pygeoapi.io) via [hetzner.de](https://www.hetzner.de) | @justb4
 Source Code Management, wiki, issues | https://github.com/geopython/pygeoapi | @pygeoapi-team
