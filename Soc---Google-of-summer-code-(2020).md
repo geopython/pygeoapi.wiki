@@ -95,11 +95,13 @@ Ideas
 
 ### Mentors
 
-- Jorge Mendes de Jesus (co-mentors under consideration) 
+- Francesco Bartoli (@francbartoli)
+- Jorge S. Mendes de Jesus (@jorgejesus) 
 
 ### Deadlines
 GSOC deadlines are [here](https://developers.google.com/open-source/gsoc/timeline)
 
 Student submission deadline: `31 March 2020`
+
 
  
