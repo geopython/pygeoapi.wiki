@@ -11,3 +11,13 @@ Meeting notes:
 - [2020-03-02](Meetings-2020-03-02)
 - [2020-02-03](Meetings-2020-02-03)
 - [2020-01-13](Meetings-2020-01-13)
+
+
+### GSoC 2020 meetings
+
+Meetings between mentors and students. 
+- [2020-06-28](GSoC-Meetings-2020-06-15)
+
+
+
+
