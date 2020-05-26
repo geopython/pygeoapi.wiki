@@ -1,6 +1,6 @@
 ## Date/Time
 
-[Monday 15 June 2020 17h UTC](https://www.worldtimebuddy.com/?qm=1&lid=12,1275339,2759794&h=12&date=2020-5-28&sln=19-20)
+[Monday 28 June 2020 17h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=5&day=28&hour=17&min=0&sec=0&p1=3583&p2=44&p3=215)
 
 ## Location
 
