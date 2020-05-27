@@ -1,6 +1,6 @@
 ## Date/Time
 
-[Monday 28 June 2020 17h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=5&day=28&hour=17&min=0&sec=0&p1=3583&p2=44&p3=215)
+[Thursday 28 May 2020 17h UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=5&day=28&hour=17&min=0&sec=0&p1=3583&p2=44&p3=215)
 
 ## Location
 
