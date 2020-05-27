@@ -4,7 +4,7 @@
 
 ## Location
 
-Zoom: ?
+https://meet.jit.si/pygeoapi
 
 ## Agenda 
 
