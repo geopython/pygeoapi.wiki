@@ -16,8 +16,4 @@ Meeting notes:
 ### GSoC 2020 meetings
 
 Meetings between mentors and students. 
-- [2020-05-28](GSoC-Meetings-2020-05-15)
-
-
-
-
+- [2020-05-28](GSoC-Meetings-2020-05-28)
