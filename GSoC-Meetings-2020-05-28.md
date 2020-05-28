@@ -11,6 +11,7 @@ https://meet.jit.si/pygeoapi
 1. Round of meetup
 2. Discussion of pygeoapi code and code guidelines
 3. Discussion of proposal and changes to be done
+4. Holydays
 
 ## Attendees
 
