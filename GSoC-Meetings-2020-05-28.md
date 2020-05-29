@@ -19,8 +19,17 @@ https://meet.jit.si/pygeoapi
 
 ## Notes
 
+- Students have less availability until 15th June since they need to close the semester
+
 ## Decisions
 
+- Implement the proposed extensions, as openapi3.0 definitions/structure before any code is done
+ 
 ## Actions
 
+- First tasks for @alex-mathew  and  @FarheenB defined
+      1.  Implement openapi3.0 definitions/structure for CQL extension (https://github.com/opengeospatial/ogcapi-features/tree/master/extensions/cql) and data transaction (https://github.com/opengeospatial/ogcapi-features/tree/master/extensions/transactions)
+
 ## Next meeting
+
+Probably on the 5th June on gitter to catch up with task
