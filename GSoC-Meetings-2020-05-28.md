@@ -28,7 +28,8 @@ https://meet.jit.si/pygeoapi
 ## Actions
 
 - First tasks for @alex-mathew  and  @FarheenB defined
-      1.  Implement openapi3.0 definitions/structure for CQL extension (https://github.com/opengeospatial/ogcapi-features/tree/master/extensions/cql) and data transaction (https://github.com/opengeospatial/ogcapi-features/tree/master/extensions/transactions)
+
+      1.  Implement openapi3.0 definitions/structure for CQL extension and data transactions
 
 ## Next meeting
 
