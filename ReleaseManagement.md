@@ -128,3 +128,8 @@ https://pygeoapi.io
 ```
 
 - Tweet release from the pygeoapi Twitter account with link to announcement from [mailing list](https://lists.osgeo.org/mailman/listinfo/pygeoapi)
+
+### Step 9
+
+Update version in master back to dev (x.y.dev0)
+
