@@ -84,7 +84,7 @@ mkdocs gh-deploy --force -m 'update release'
 
 #### Step 7
 
-- Update mailling list: 
+- Update mailing list: 
 
 ```
 The pygeoapi team announces the release of pygeoapi x.y.z.
@@ -113,4 +113,4 @@ The pygeoapi team
 https://pygeoapi.io
 ```
 
-- Tweet release from the pygeoapi Twitter account with link to mailing list thread
+- Tweet release from the pygeoapi Twitter account with link to announcement from [mailing list](https://lists.osgeo.org/mailman/listinfo/pygeoapi)
