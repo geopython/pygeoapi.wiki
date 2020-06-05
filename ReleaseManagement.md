@@ -74,8 +74,10 @@ Requires changes within the [demo.pygeoapi.io GH repo](https://github.com/geopyt
 
 #### Step 6
 
-- update https://github.com/geopython/pygeoapi.io/blob/master/docs/download.md
-- push updates
+Update https://github.com/geopython/pygeoapi.io/blob/master/docs/download.md
+
+Push updates
+
 ```bash
 git commit -m 'update release' docs/download.md
 git push origin master
@@ -83,6 +85,18 @@ mkdocs gh-deploy --force -m 'update release'
 ```
 
 #### Step 7
+
+Add the x.y.z documentation to readthedocs.org
+
+- go to https://readthedocs.org/projects/pygeoapi
+- under 'Build a version', select 'latest' and click 'Build'
+- this will cause readthedocs.org to sync release tags, new version will appear
+- go to https://readthedocs.org/projects/pygeoapi/versions
+  - find x.y.z
+  - click 'Active' and ensure visibility is set to 'Public'
+  - click 'Submit'
+
+#### Step 8
 
 - Update mailing list: 
 
