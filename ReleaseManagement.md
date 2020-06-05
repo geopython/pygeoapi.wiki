@@ -81,3 +81,36 @@ git commit -m 'update release' docs/download.md
 git push origin master
 mkdocs gh-deploy --force -m 'update release'
 ```
+
+#### Step 7
+
+- Update mailling list: 
+
+```
+The pygeoapi team announces the release of pygeoapi x.y.z.
+
+<release highlights>
+
+Source and binary downloads:
+----------------------------
+
+The source code is available at:
+
+https://pygeoapi.io/download
+
+PyPI packages are available at:
+
+https://pypi.org/project/pygeoapi
+
+Version x.y.x (YYYY-MM-DD):
+---------------------------
+
+[Bulleted list of enhancements / bug fixes]
+
+All contributions are always welcome.
+
+The pygeoapi team
+https://pygeoapi.io
+```
+
+- Tweet release from the pygeoapi Twitter account with link to mailing list thread
