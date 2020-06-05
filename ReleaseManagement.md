@@ -102,8 +102,8 @@ PyPI packages are available at:
 
 https://pypi.org/project/pygeoapi
 
-Version x.y.x (YYYY-MM-DD):
----------------------------
+Version x.y.x (YYYY-MM-DD)
+--------------------------
 
 [Bulleted list of enhancements / bug fixes]
 
