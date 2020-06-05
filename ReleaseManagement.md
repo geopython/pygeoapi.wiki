@@ -13,13 +13,13 @@ Make sure the source passes Travis CI, OGC CITE tests and unit tests
 #### Step 3
 Create a release tag against master:
 
-- update desired branch with `x.y.z` in `pygeoapi/__init__.py`
+- update desired branch with `x.y.z` in `pygeoapi/__init__.py` and `docs/source/conf.py`
 - update changelog information in `debian/changelog`
 - commit the above updates:
 
 ```bash
 # in branch master
-git commit -am 'update release version'
+git commit -m 'update release version' pygeoapi/__init__.py docs/source/conf.py debian/changelog
 git push origin master # or branch if releasing from a branch
 ```
 
