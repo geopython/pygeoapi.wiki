@@ -71,3 +71,13 @@ Requires changes within the [demo.pygeoapi.io GH repo](https://github.com/geopyt
 * restart: 
   * `cd git/services/pygeoapi_stable`
   * restart: `./stop.sh`then `./start.sh`    
+
+#### Step 6
+
+- update https://github.com/geopython/pygeoapi.io/blob/master/docs/download.md
+- push updates
+```bash
+git commit -m 'update release' docs/download.md
+git push origin master
+mkdocs gh-deploy --force -m 'update release'
+```
