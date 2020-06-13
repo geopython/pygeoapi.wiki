@@ -1,10 +1,9 @@
 Welcome to the pygeoapi wiki!
 
 * [Live Deployments](LiveDeployments)
-* [Sponsorship](Sponsorship)
 * [Meetings](Meetings)
 * [Budget](Budget)
-
+* [Sponsorship](Sponsorship)
 * [Release Management](ReleaseManagement)
 * [OGC Compliance](OGCCompliance)
 * [Design](Design)
