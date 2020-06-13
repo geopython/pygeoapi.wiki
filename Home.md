@@ -1,6 +1,7 @@
 Welcome to the pygeoapi wiki!
 
 * [Live Deployments](LiveDeployments)
+* [Sponsorship](Sponsorship)
 * [Meetings](Meetings)
 * [Budget](Budget)
 
