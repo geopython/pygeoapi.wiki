@@ -24,4 +24,5 @@ This presentation will provide an overview of pygeoapi, current status and more 
 
 # Authors affiliation
 
-TBD
+- Tom Kralidis (Open Source Geospatial Foundation tomkralidis@gmail.com)
+- Francesco Bartoli (Geobeyond Srl francesco.bartoli@geobeyond.it)
