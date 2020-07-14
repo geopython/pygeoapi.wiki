@@ -26,3 +26,4 @@ This presentation will provide an overview of pygeoapi, current status and more 
 
 - Francesco Bartoli (Geobeyond Srl francesco.bartoli@geobeyond.it)
 - Tom Kralidis (Open Source Geospatial Foundation tomkralidis@gmail.com)
+- Angelos Tzotsos (Open Source Geospatial Foundation tzotsos@osgeo.org)
