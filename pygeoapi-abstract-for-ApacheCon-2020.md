@@ -1,6 +1,6 @@
 # Title
 
-pygeoapi - Towards a Python Web API for OGC Standard Maps
+pygeoapi: an OSGeo community project implementing OGC API standards
 
 # Abstract
 
