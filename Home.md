@@ -8,6 +8,7 @@ Welcome to the pygeoapi wiki!
 * [OGC Compliance](OGCCompliance)
 * [Design](Design)
 * [Technical Infrastructure](Technical-Infrastructure)
+* [Code development workflow](Code-development-workflow)
 * [Twitter account](TwitterAccount)
 
 * [Google Summer of Code 2020](Soc---Google-of-summer-code-(2020))
