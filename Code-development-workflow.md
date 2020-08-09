@@ -27,11 +27,24 @@ pygeoapi-master ---FORK---> pygeoapi-user001-master
                                                 \----------- pygeoapi-user001-issue4456
 ```
 
-**Don't forget to sync/merge** the main pygeoapi-master into your fork's master and merge (or rebase) master into branch [version-control-branching](https://github.com/geopython/pygeoapi/blob/master/CONTRIBUTING.md#version-control-branching)
+**Don't forget to sync/merge** the main pygeoapi-master into your fork's master and merge (or rebase) master into branch [version-control-branching](https://github.com/geopython/pygeoapi/blob/master/CONTRIBUTING.md#version-control-branching). This requires that you first [configure a remote for a fork](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork), indicating that git should use the pygeoapi repository:
+
+```
+git remote add upstream https://github.com/geopython/pygeoapi.git
+```
 
 ## 3. Code formatting 
 
-TODO PEP8
+pygeoapi follows the [PEP8 style guide](https://www.python.org/dev/peps/pep-0008/), with:
+*  `snake_case` for variables 
+*  lower case for `modules` and `packages`
+*  upper case for `CONSTANTS`
+*  `UpperCaseCamel` for classes 
+*  Methods can also be protected with `_` or private `__`
+
+For complete code formatting indications please check [here](https://gist.github.com/etigui/7600441926e73c3385057718c2fdef8e)
+
+pygeoapi uses [Flake8](https://flake8.pycqa.org/en/latest/) as style guide enforcement tool
 
 ## 4. code/functionality testing 
 
