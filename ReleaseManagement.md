@@ -127,7 +127,9 @@ The pygeoapi team
 https://pygeoapi.io
 ```
 
-- Tweet release from the pygeoapi Twitter account with link to announcement from [mailing list](https://lists.osgeo.org/mailman/listinfo/pygeoapi)
+- Tweet release from the [pygeoapi Twitter account](https://twitter.com/pygeoapi) with link to announcement from [mailing list](https://lists.osgeo.org/mailman/listinfo/pygeoapi)
+
+- Update the [OSGeo project page](https://www.osgeo.org/projects/pygeoapi/) if features have been updated (i.e. new standard support, etc.) x
 
 ### Step 9
 
