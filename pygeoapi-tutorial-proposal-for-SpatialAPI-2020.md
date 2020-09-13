@@ -23,8 +23,8 @@ Description: pygeoapi is an OGC Reference Implementation supporting numerous [OG
 
 - publishing raster data
 - publishing files to a STAC Catalog
-- using in QGIS
-- Jupyter and OWLSib example
+- using pygeoapi in QGIS
+- using pygeoapi with Jupyter and OWLSib
 
 # Authors affiliation
 
