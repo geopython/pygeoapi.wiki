@@ -1,0 +1,26 @@
+
+Proposal for [SpatialAPI'20](https://sites.google.com/ucr.edu/spatialapi20) (2020-11-03)
+
+Title: implementing OGC API standards with pygeoapi
+
+URL: https://pygeoapi.io
+
+Description: pygeoapi is an OGC Reference Implementation supporting numerous [OGC API](https://ogcapi.org.org) specifications.  Lightweight, easy to deploy and cloud-ready, pygeoapi's architecture facilitates publishing datasets and processes from multiple data sources to the Web.  This tutorial will cover publishing geospatial data to the Web, and using the API from QGIS, OWSLib and a web browser.  pygeoapi supports the following OGC API standards:
+
+- OGC API - Features (OAFeat)
+- OGC API - Coverages (OACov)
+- OGC API - Processes (OAProc)
+- SpatioTemporal Asset Catalog (STAC)
+
+# Tutorial plan
+
+- install and configuration
+- pygeoapi tour
+- publishing data
+- using in QGIS
+- Jupyter and OWLSib example
+
+# Authors affiliation
+
+- Tom Kralidis (Open Source Geospatial Foundation tomkralidis@gmail.com)
+- Paul van Genuchten (GeoCat B.V. paul.vangenuchten@geocat.net)
