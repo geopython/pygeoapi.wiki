@@ -1,5 +1,5 @@
 
-Proposal for [SpatialAPI'20](https://sites.google.com/ucr.edu/spatialapi20) (2020-11-03)
+Proposal for [SpatialAPI 2020](https://sites.google.com/ucr.edu/spatialapi20) (2020-11-03)
 
 Title: implementing OGC API standards with pygeoapi
 
@@ -14,9 +14,15 @@ Description: pygeoapi is an OGC Reference Implementation supporting numerous [OG
 
 # Tutorial plan
 
+## Session 1 (45 minutes)
 - install and configuration
 - pygeoapi tour
-- publishing data
+- publishing vector data
+
+## Session 2 (45 minutes)
+
+- publishing raster data
+- publishing files to a STAC Catalog
 - using in QGIS
 - Jupyter and OWLSib example
 
