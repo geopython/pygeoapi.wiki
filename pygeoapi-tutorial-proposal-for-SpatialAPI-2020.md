@@ -30,3 +30,4 @@ Description: pygeoapi is an OGC Reference Implementation supporting numerous [OG
 
 - Tom Kralidis (Open Source Geospatial Foundation tomkralidis@gmail.com)
 - Paul van Genuchten (GeoCat B.V. paul.vangenuchten@geocat.net)
+- Angelos Tzotsos (Open Source Geospatial Foundation tzotsos@osgeo.org)
