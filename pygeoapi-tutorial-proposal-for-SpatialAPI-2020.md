@@ -5,7 +5,7 @@ Title: implementing OGC API standards with pygeoapi
 
 URL: https://pygeoapi.io
 
-Description: pygeoapi is an OGC Reference Implementation supporting numerous [OGC API](https://ogcapi.org.org) specifications.  Lightweight, easy to deploy and cloud-ready, pygeoapi's architecture facilitates publishing datasets and processes from multiple data sources to the Web.  This tutorial will cover publishing geospatial data to the Web, and using the API from QGIS, OWSLib and a web browser.  pygeoapi supports the following OGC API standards:
+Description: pygeoapi is an OGC Reference Implementation supporting numerous [OGC API](https://ogcapi.ogc.org) specifications.  Lightweight, easy to deploy and cloud-ready, pygeoapi's architecture facilitates publishing datasets and processes from multiple data sources to the Web.  This tutorial will cover publishing geospatial data to the Web, and using the API from QGIS, OWSLib and a web browser.  pygeoapi supports the following OGC API standards:
 
 - OGC API - Features (OAFeat)
 - OGC API - Coverages (OACov)
