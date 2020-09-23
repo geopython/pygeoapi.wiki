@@ -10,8 +10,203 @@ pygeoapi's [Elasticsearch provider](https://docs.pygeoapi.io/en/latest/data-publ
 - a custom provider can be written to work with alternative ES setups, which would then serialize results as GeoJSON for pygeoapi upstream callers
 - a useful litmus test is running `ogrinfo` directly against a given ES index.  If the ES index is compatible with [GDAL/OGR](https://gdal.org/drivers/vector/elasticsearch.html), it will be compatible with pygeoapi's ES provider
 - a given ES index requires the document `_id` to be consistent with an equivalent property (can be named anything) in the underlying GeoJSON document's `properties` object (this allows pygeoapi to do id queries with consistency
+- for OGC API - Records, we exclude certain internal fields which are not displayed to the user
+- `limit` and `startindex` parameters from the OGC API endpoint are not passed in the ES request payload, but as parameters to the programming API
 
 
 # Requests
+
+## items endpoint, no query parameters
+
+URL: http://localhost:5000/collections/records/items?f=json
+
+ES request:
+```json
+{
+    "track_total_hits": true,
+    "query": {
+        "bool": {
+            "filter": []
+        }
+    },
+    "_source": {
+        "excludes": [
+            "properties._raw_metadata"
+        ]
+    }
+}
+```
+
+## items endpoint, bbox parameter
+
+URL: http://localhost:5000/collections/records/items?f=json&bbox=-142,42,-52,84
+
+ES request:
+```json
+{
+    "track_total_hits": true,
+    "query": {
+        "bool": {
+            "filter": [
+                {
+                    "geo_shape": {
+                        "geometry": {
+                            "shape": {
+                                "type": "envelope",
+                                "coordinates": [
+                                    [
+                                        -142.0,
+                                        84.0
+                                    ],
+                                    [
+                                        -52.0,
+                                        42.0
+                                    ]
+                                ]
+                            },
+                            "relation": "intersects"
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    "_source": {
+        "excludes": [
+            "properties._raw_metadata"
+        ]
+    }
+}
+```
+
+## items endpoint, bbox + property parameters
+
+URL: http://localhost:5000/collections/records/items?f=json&bbox=-142,42,-52,84&title=foo
+
+ES request:
+```json
+{
+    "track_total_hits": true,
+    "query": {
+        "bool": {
+            "filter": [
+                {
+                    "geo_shape": {
+                        "geometry": {
+                            "shape": {
+                                "type": "envelope",
+                                "coordinates": [
+                                    [
+                                        -142.0,
+                                        84.0
+                                    ],
+                                    [
+                                        -52.0,
+                                        42.0
+                                    ]
+                                ]
+                            },
+                            "relation": "intersects"
+                        }
+                    }
+                },
+                {
+                    "match": {
+                        "properties.title": "foo"
+                    }
+                }
+            ]
+        }
+    },
+    "_source": {
+        "excludes": [
+            "properties._raw_metadata"
+        ]
+    }
+}
+```
+
+## items endpoint, bbox + q parameters
+
+URL: http://localhost:5000/collections/records/items?f=json&bbox=-142,42,-52,84&q=foo
+
+ES request:
+```json
+{
+    "track_total_hits": true,
+    "query": {
+        "bool": {
+            "filter": [
+                {
+                    "geo_shape": {
+                        "geometry": {
+                            "shape": {
+                                "type": "envelope",
+                                "coordinates": [
+                                    [
+                                        -142.0,
+                                        84.0
+                                    ],
+                                    [
+                                        -52.0,
+                                        42.0
+                                    ]
+                                ]
+                            },
+                            "relation": "intersects"
+                        }
+                    }
+                }
+            ],
+            "must": {
+                "query_string": {
+                    "query": "foo"
+                }
+            }
+        }
+    },
+    "_source": {
+        "excludes": [
+            "properties._raw_metadata"
+        ]
+    }
+}
+```
+## items endpoint, q + datetime parameters
+
+URL: http://localhost:5000/collections/records/items?f=json&q=metar&datetime=2020-09-11T00:00:00Z/2020-09-12T00:00:00Z
+
+ES request:
+```json
+{
+    "track_total_hits": true,
+    "query": {
+        "bool": {
+            "filter": [
+                [
+                    {
+                        "range": {
+                            "properties.datetime": {
+                                "gte": "2020-09-11T00:00:00Z",
+                                "lte": "2020-09-12T00:00:00Z"
+                            }
+                        }
+                    }
+                ]
+            ],
+            "must": {
+                "query_string": {
+                    "query": "metar"
+                }
+            }
+        }
+    },
+    "_source": {
+        "excludes": [
+            "properties._raw_metadata"
+        ]
+    }
+}
+```
 
 Note that 
