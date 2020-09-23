@@ -211,7 +211,7 @@ ES request:
 
 ## items endpoint with bbox, datetime, and q parameters
 
-URL: http://localhost:5000/collections/records/items?f=json&&bbox=-152,42,-52,84&q=metar&datetime=2020-09-11T00:00:00Z/2020-09-12T00:00:00Z
+URL: http://localhost:5000/collections/records/items?f=json&bbox=-152,42,-52,84&q=metar&datetime=2020-09-11T00:00:00Z/2020-09-12T00:00:00Z
 
 ES request:
 ```json
