@@ -265,3 +265,36 @@ ES request:
     }
 }
 ```
+
+## items endpoint with and q and sortby parameters
+
+URL: http://localhost:5000/collections/records/items?f=json&q=metar&sortby=title
+
+ES request:
+```json
+{
+    "track_total_hits": true,
+    "query": {
+        "bool": {
+            "filter": [],
+            "must": {
+                "query_string": {
+                    "query": "metar"
+                }
+            }
+        }
+    },
+    "sort": [
+        {
+            "properties.title.raw": {
+                "order": "desc"
+            }
+        }
+    ],
+    "_source": {
+        "excludes": [
+            "properties._raw_metadata"
+        ]
+    }
+}
+```
