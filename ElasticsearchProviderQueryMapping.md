@@ -12,7 +12,7 @@ pygeoapi's [Elasticsearch provider](https://docs.pygeoapi.io/en/latest/data-publ
 - a given ES index requires the document `_id` to be consistent with an equivalent property (can be named anything) in the underlying GeoJSON document's `properties` object (this allows pygeoapi to do id queries with consistency
 - for OGC API - Records, we exclude certain internal fields which are not displayed to the user
 - `limit` and `startindex` parameters from the OGC API endpoint are not passed in the ES request payload, but as parameters to the [Python Elasticsearch](https://elasticsearch-py.readthedocs.io/en/master/) API
-- `track_total_hits` is a (boolean) parameter on whether to show actual counts (defaults to max of 10000)
+- `track_total_hits` is a (boolean) parameter on whether to show actual counts (defaults to a maximum of 10000)
 - there may be better ways to formulate these ES queries
 
 # Requests
