@@ -13,6 +13,7 @@ pygeoapi's [Elasticsearch provider](https://docs.pygeoapi.io/en/latest/data-publ
 - for OGC API - Records, we exclude certain internal fields which are not displayed to the user
 - `limit` and `startindex` parameters from the OGC API endpoint are not passed in the ES request payload, but as parameters to the [Python Elasticsearch](https://elasticsearch-py.readthedocs.io/en/master/) API
 - `track_total_hits` is a (boolean) parameter on whether to show actual counts (defaults to 10000)
+- there may be better ways to formulate these ES queries
 
 # Requests
 
