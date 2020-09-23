@@ -209,4 +209,59 @@ ES request:
 }
 ```
 
-Note that 
+## items endpoint with bbox, datetime, and q parameters
+
+URL: http://localhost:5000/collections/records/items?f=json&&bbox=-152,42,-52,84&q=metar&datetime=2020-09-11T00:00:00Z/2020-09-12T00:00:00Z
+
+ES request:
+```json
+{
+    "track_total_hits": true,
+    "query": {
+        "bool": {
+            "filter": [
+                {
+                    "geo_shape": {
+                        "geometry": {
+                            "shape": {
+                                "type": "envelope",
+                                "coordinates": [
+                                    [
+                                        -152.0,
+                                        84.0
+                                    ],
+                                    [
+                                        -52.0,
+                                        42.0
+                                    ]
+                                ]
+                            },
+                            "relation": "intersects"
+                        }
+                    }
+                },
+                [
+                    {
+                        "range": {
+                            "properties.datetime": {
+                                "gte": "2020-09-11T00:00:00Z",
+                                "lte": "2020-09-12T00:00:00Z"
+                            }
+                        }
+                    }
+                ]
+            ],
+            "must": {
+                "query_string": {
+                    "query": "metar"
+                }
+            }
+        }
+    },
+    "_source": {
+        "excludes": [
+            "properties._raw_metadata"
+        ]
+    }
+}
+```
