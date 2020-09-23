@@ -16,7 +16,7 @@ pygeoapi's [Elasticsearch provider](https://docs.pygeoapi.io/en/latest/data-publ
 
 # Requests
 
-## items endpoint, no query parameters
+## items endpoint with no query parameters
 
 URL: http://localhost:5000/collections/records/items?f=json
 
@@ -37,7 +37,7 @@ ES request:
 }
 ```
 
-## items endpoint, bbox parameter
+## items endpoint with bbox parameter
 
 URL: http://localhost:5000/collections/records/items?f=json&bbox=-142,42,-52,84
 
@@ -79,7 +79,7 @@ ES request:
 }
 ```
 
-## items endpoint, bbox + property parameters
+## items endpoint with bbox and property parameters
 
 URL: http://localhost:5000/collections/records/items?f=json&bbox=-142,42,-52,84&title=foo
 
@@ -126,7 +126,7 @@ ES request:
 }
 ```
 
-## items endpoint, bbox + q parameters
+## items endpoint with bbox and q parameters
 
 URL: http://localhost:5000/collections/records/items?f=json&bbox=-142,42,-52,84&q=foo
 
@@ -172,7 +172,7 @@ ES request:
     }
 }
 ```
-## items endpoint, q + datetime parameters
+## items endpoint with q and datetime parameters
 
 URL: http://localhost:5000/collections/records/items?f=json&q=metar&datetime=2020-09-11T00:00:00Z/2020-09-12T00:00:00Z
 
