@@ -184,16 +184,14 @@ ES request:
     "query": {
         "bool": {
             "filter": [
-                [
-                    {
-                        "range": {
-                            "properties.datetime": {
-                                "gte": "2020-09-11T00:00:00Z",
-                                "lte": "2020-09-12T00:00:00Z"
-                            }
+                {
+                    "range": {
+                        "properties.datetime": {
+                            "gte": "2020-09-11T00:00:00Z",
+                            "lte": "2020-09-12T00:00:00Z"
                         }
                     }
-                ]
+                }
             ],
             "must": {
                 "query_string": {
@@ -241,16 +239,14 @@ ES request:
                         }
                     }
                 },
-                [
-                    {
-                        "range": {
-                            "properties.datetime": {
-                                "gte": "2020-09-11T00:00:00Z",
-                                "lte": "2020-09-12T00:00:00Z"
-                            }
+                {
+                    "range": {
+                        "properties.datetime": {
+                            "gte": "2020-09-11T00:00:00Z",
+                            "lte": "2020-09-12T00:00:00Z"
                         }
                     }
-                ]
+                }
             ],
             "must": {
                 "query_string": {
