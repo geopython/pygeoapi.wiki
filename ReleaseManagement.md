@@ -64,6 +64,7 @@ Upgrade `stable` version of `pygeoapi` on [demo.pygeoapi.io/stable](https://demo
 Requires changes within the [demo.pygeoapi.io GH repo](https://github.com/geopython/demo.pygeoapi.io) and the demo server:
 
 * edit/commit/push [docker-compose file](https://github.com/geopython/demo.pygeoapi.io/blob/master/services/pygeoapi_stable/docker-compose.yml): set new version tag `x.y.z` of `image: geopython/pygeoapi: x.y.z`
+* edit/commit/push the [stable configuration](https://github.com/geopython/demo.pygeoapi.io/blob/master/services/pygeoapi_stable/local.config.yml): set new version in `metadata.identification.title`
 * login with admin account on demo server `demo.pygeoapi.io`
 * `cd git`
 * pull changes on server: `./refresh-git.sh`
