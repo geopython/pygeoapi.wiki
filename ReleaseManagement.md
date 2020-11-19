@@ -66,11 +66,11 @@ Requires changes within the [demo.pygeoapi.io GH repo](https://github.com/geopyt
 * edit/commit/push [docker-compose file](https://github.com/geopython/demo.pygeoapi.io/blob/master/services/pygeoapi_stable/docker-compose.yml): set new version tag `x.y.z` of `image: geopython/pygeoapi: x.y.z`
 * edit/commit/push the [stable configuration](https://github.com/geopython/demo.pygeoapi.io/blob/master/services/pygeoapi_stable/local.config.yml): set new version in `metadata.identification.title`
 * login with admin account on demo server `demo.pygeoapi.io`
-* `cd git`
+* `cd ~/git`
 * pull changes on server: `./refresh-git.sh`
 * no rebuild needed, only possible changes in [local.config.yml](https://github.com/geopython/demo.pygeoapi.io/blob/master/services/pygeoapi_stable/local.config.yml) if config-conventions have changed
 * restart: 
-  * `cd git/services/pygeoapi_stable`
+  * `cd ~/git/services/pygeoapi_stable`
   * restart: `./stop.sh`then `./start.sh`    
 
 #### Step 6
