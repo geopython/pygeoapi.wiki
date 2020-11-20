@@ -37,7 +37,7 @@ git remote add upstream https://github.com/geopython/pygeoapi.git
 
 A good programmer is the one that writes clear and easy to understand code based on well established guidelines, not the one that writes smart code. 
 
-### 3.1 PEP8 
+### 3.1 PEP8 - Python code style
 
 pygeoapi follows the [PEP 8 — the Style Guide for Python Code](https://pep8.org) and [Python naming conventions](https://gist.github.com/etigui/7600441926e73c3385057718c2fdef8e), in a nutshell:
 
@@ -49,6 +49,8 @@ pygeoapi follows the [PEP 8 — the Style Guide for Python Code](https://pep8.or
 * Methods can also be protected with `_` or private `__`
 * Variable name collision is avoid by adding an extra `_` e.g Use `csv_ instead of `csv`
 * English words only, with proper description of functionality and/or content.
+* Follow OGC standard names (See: [4.1 pygeoapi API](#-4.1-pygeoapi-api))
+
 
 ### 3.2 Understandable code
 
@@ -56,19 +58,51 @@ PEP8 style convention helps on readability, but code should **also** be understa
 
 [Hoe to write code that everyone can read](https://medium.com/python-in-plain-english/how-to-write-code-that-everyone-can-read-f00027db77b1)
 
-
 ![code quality](https://imgs.xkcd.com/comics/code_quality.png)
 
 Source: [https://xkcd.com/1513/](https://xkcd.com/1513/) and [Geo-python](https://geo-python.github.io/site/master/notebooks/L3/gcp-3-pep8.html)
 
+### 3.4 Pydocs
 
-## 4. code/functionality testing 
+TODO
+
+### 3.5 Read the docs
+
+TODO
+
+## 4. pygeoapi code structure
+
+pygeoapi code uses:
+
+- an API first approach that is wrapped by a web framework ([Flask](https://flask.palletsprojects.com/en/1.1.x/), [Django](https://www.djangoproject.com/) or [Starlette](https://www.starlette.io/)), 
+- plugins approach
+- object oriented template approach 
+- EAFP (it’s easier to ask for forgiveness than permission)
+- Prefer DRY (Don't Repeat Yourself) but when necessary WET (Write Everything Twice)
+
+### 4.1 pygeoapi API
+
+The API structure is defined on [pygeoapi/apy.py](https://github.com/geopython/pygeoapi/blob/master/pygeoapi/api.py) module and `class API`, this is the projects's core. The method naming in `class API` is no coincidence, it follow [OGC API](https://ogcapi.ogc.org/) names and definitions, for example, in [OGC Features](https://github.com/opengeospatial/ogcapi-features) we have an endpoint defined as:
+
+```
+GET /collections     
+```
+
+This REST end point describes the collections available, the associated method is: 
+
+```python3
+    def describe_collections(self, headers_, format_, dataset=None):
+```
+
+<VERB>_<OBJECT> is the standard terminology.
+
+## 5. code/functionality testing 
 
 pygeoapi project implements test driven development see:([advantages-of-test-driven-development](https://apiumhub.com/tech-blog-barcelona/advantages-of-test-driven-development/))   
 
 pygeoapi has 3 levels of code/functionality: local and remote
 
-### 4.1 code testing - local
+### 5.1 code testing - local
 
 pygeopapi uses pytest for unit testing based on the [pygeoapi testing documentation](https://docs.pygeoapi.io/en/latest/development.html#testing)
 
@@ -80,19 +114,4 @@ After code develop, unit test **SHOULD** be implemented (a bit ok common sense..
 python -m pytest tests/test_api.py
 ```
 
-
 This is the first step to determine if developed code can properly integrate pygeoapi and it doesn't affect pre-existing code and functionality
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
