@@ -74,13 +74,13 @@ TODO
 
 pygeoapi code uses:
 
-- an API first approach that is wrapped by a web framework ([Flask](https://flask.palletsprojects.com/en/1.1.x/), [Django](https://www.djangoproject.com/) or [Starlette](https://www.starlette.io/)), 
-- plugins approach
-- object oriented template approach 
+- an API first approach that is wrapped by a web framework ([Flask](https://flask.palletsprojects.com/en/1.1.x/) or [Starlette](https://www.starlette.io/)), 
+- object oriented template approach
+- plugins approach 
 - EAFP (it’s easier to ask for forgiveness than permission)
 - Prefer DRY (Don't Repeat Yourself) but when necessary WET (Write Everything Twice)
 
-### 4.1 pygeoapi API
+### 4.2 pygeoapi API
 
 The API structure is defined on [pygeoapi/apy.py](https://github.com/geopython/pygeoapi/blob/master/pygeoapi/api.py) module and `class API`, this is the projects's core. The method naming in `class API` is no coincidence, it follow [OGC API](https://ogcapi.ogc.org/) names and definitions, for example, in [OGC Features](https://github.com/opengeospatial/ogcapi-features) we have an endpoint defined as:
 
@@ -94,7 +94,37 @@ This REST end point describes the collections available, the associated method i
     def describe_collections(self, headers_, format_, dataset=None):
 ```
 
-<VERB>_<OBJECT> is the standard terminology.
+`<VERB>_<OBJECT>` is the standard terminology.
+
+### 4.2 Web-frameworks
+
+Web-frameworks libraries are responsible for:
+
+- HTTP requests/responses
+- URL routing
+- Configuration loading
+
+
+REST end points defined by the OGC standards (see [here](https://app.swaggerhub.com/apis/cportele/ogcapi-features-1-example2/1.0.0) for example) are supported by the web-framework, with its communities approaches, philosophies and perks.
+
+Currently the are two web-frameworks supported
+
+- Flask code ([pygeoapi/flask_app.py](https://github.com/geopython/pygeoapi/blob/master/pygeoapi/flask_app.py))
+- Starlette code ([pygeoapi/starlette_app.py](https://github.com/geopython/pygeoapi/blob/master/pygeoapi/starlette_app.py))
+
+pygeoapi project tends to use Flask as the default web-framework. As guideline, the function name convention should be identical (or very close) to the HTTP request route e.g:
+
+```python3
+
+@BLUEPRINT.route('/openapi')
+def openapi():
+    """
+    OpenAPI endpoint
+    :returns: HTTP response
+    """
+    with open(os.environ.get('PYGEOAPI_OPENAPI'), encoding='utf8') as ff:
+        openapi = yaml_load(ff)
+```
 
 ## 5. code/functionality testing 
 
