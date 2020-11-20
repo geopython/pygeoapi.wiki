@@ -2,7 +2,7 @@
 
 Code workflow is the sequential steps and procedures that are implemented by the pygeoapi project for code development, testing and implementation. This is a more structured sequential description comparing with contribution guidelines.
 
-pygeoapi contributions guidelines are found on this page [CONTRIBUTING.md](https://github.com/geopython/pygeoapi/blob/master/CONTRIBUTING.md).
+pygeoapi contributions guidelines and instruction on how to submit tickets are found on this page [CONTRIBUTING.md](https://github.com/geopython/pygeoapi/blob/master/CONTRIBUTING.md).
 
 Check it to understand development workflow. 
 
@@ -18,33 +18,49 @@ pygeoapi-master ---FORK---> pygeoapi-user001-master
 
 ## 2. Issues and branches
 
-Github issues can be related to bugs, new feature requests, blue sky research etc. For bug reporting please follow the [what to put in your bug report](https://github.com/geopython/pygeoapi/blob/master/CONTRIBUTING.md#what-to-put-in-your-bug-report)
+Github issues should be related to bugs, new feature requests, blue sky research etc. For bug reporting please follow the guideline [what to put in your bug report](https://github.com/geopython/pygeoapi/blob/master/CONTRIBUTING.md#what-to-put-in-your-bug-report)
 
-code development should be oriented in such a way that it solves (or deals with) one issue only. Issues tend to be associated with branches, and code commits go into that specific branch. 
+code development should be oriented in such a way that it solves (or deals with) one issue only. Issues tend to be associated with branches, and code commits go into that specific branch. This also facilitates the Pull Request reviewing process.
 
 ```
 pygeoapi-master ---FORK---> pygeoapi-user001-master 
                                                 \----------- pygeoapi-user001-issue4456
 ```
 
-**Don't forget to sync/merge** the main pygeoapi-master into your fork's master and merge (or rebase) master into branch [version-control-branching](https://github.com/geopython/pygeoapi/blob/master/CONTRIBUTING.md#version-control-branching). This requires that you first [configure a remote for a fork](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork), indicating that git should use the pygeoapi repository:
+**Don't forget to sync/merge** the main pygeoapi-master into your fork's master and merge (or rebase) master into branch [version-control-branching](https://github.com/geopython/pygeoapi/blob/master/CONTRIBUTING.md#version-control-branching). This requires that you first [configure a remote for a fork](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/configuring-a-remote-for-a-fork), indicating the upstream location of the main code:
 
 ```
 git remote add upstream https://github.com/geopython/pygeoapi.git
 ```
 
-## 3. Code formatting 
+## 3. Code development
 
-pygeoapi follows the [PEP8 style guide](https://www.python.org/dev/peps/pep-0008/), with:
-*  `snake_case` for variables 
-*  lower case for `modules` and `packages`
-*  upper case for `CONSTANTS`
-*  `UpperCaseCamel` for classes 
-*  Methods can also be protected with `_` or private `__`
+A good programmer is the one that writes clear and easy to understand code based on well established guidelines, not the one that writes smart code. 
 
-For complete code formatting indications please check [here](https://gist.github.com/etigui/7600441926e73c3385057718c2fdef8e)
+### 3.1 PEP8 
 
-pygeoapi uses [Flake8](https://flake8.pycqa.org/en/latest/) as style guide enforcement tool
+pygeoapi follows the [PEP 8 — the Style Guide for Python Code](https://pep8.org) and [Python naming conventions](https://gist.github.com/etigui/7600441926e73c3385057718c2fdef8e), in a nutshell:
+
+* `snake_case` for variables 
+* lower case for `modules` and `packages`
+* upper case for `CONSTANTS`
+* `UpperCaseCamel` for classes
+* CAPITALS for constants  
+* Methods can also be protected with `_` or private `__`
+* Variable name collision is avoid by adding an extra `_` e.g Use `csv_ instead of `csv`
+* English words only, with proper description of functionality and/or content.
+
+### 3.2 Understandable code
+
+PEP8 style convention helps on readability, but code should **also** be understandable. This can be achieved by simple English variables, good comments, and consistency.    
+
+[Hoe to write code that everyone can read](https://medium.com/python-in-plain-english/how-to-write-code-that-everyone-can-read-f00027db77b1)
+
+
+![code quality](https://imgs.xkcd.com/comics/code_quality.png)
+
+Source: [https://xkcd.com/1513/](https://xkcd.com/1513/) and [Geo-python](https://geo-python.github.io/site/master/notebooks/L3/gcp-3-pep8.html)
+
 
 ## 4. code/functionality testing 
 
