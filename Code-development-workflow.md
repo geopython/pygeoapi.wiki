@@ -127,13 +127,80 @@ pygeoapi |release| documentation
 
    introduction
    how-pygeoapi-works
+
 ```
 
 The TOC names will the point to the individual `*rst`
 
-### 3.4.2 Building documentation
+### 3.4.2 API documentation
 
-TODO
+Remember pydocs and code comments ?! RTD will automatically pull the content from pygeoapi code and build the API documentation, **it is important that new packages and modules are added to `openapi.rst` **. For example a package, module/class and then class would have the following syntax
+
+```rst
+
+Provider
+--------
+
+.. automodule:: pygeoapi.provider
+   :show-inheritance:
+   :members:
+   :private-members:
+   :special-members:
+
+
+Base class
+^^^^^^^^^^
+
+.. automodule:: pygeoapi.provider.base
+   :show-inheritance:
+   :members:
+   :private-members:
+   :special-members:
+
+
+CSV provider
+^^^^^^^^^^^^
+
+.. automodule:: pygeoapi.provider.csv_
+   :show-inheritance:
+   :members:
+   :private-members:
+
+
+```
+
+### 3.4.3 Building documentation (local)
+
+On folder `pygeoapi/docs`:
+
+```
+#make help
+make html
+::
+Running Sphinx v3.0.1
+loading pickled environment... done
+:: 
+The HTML pages are in build/html
+``` 
+
+and documentation in available on `build/html` as read the docs that can viewed on a browser: `firefox build/html/index.html` 
+
+### 3.4.4 Personal RTD on Github (automatic build)
+
+Github has very good support for RDT and you can use even use it on your personal repository on the issue that you are working on.
+
+First, you need to create an account on [read the docs](https://readthedocs.org/) > `Sign up`
+Second, connect your read the docs account to Gihub on `admin control panel`
+
+![CP_RTD](https://s3-eu-west-1.amazonaws.com/cdn.pbrd.co/images/JBx81ZF.png?o=1)
+ 
+Third, you need to the webhook URL from RTD and then relate it  your personal repository setting.
+
+Instructions can be found here on how to set RTD on your personal repository: [https://docs.readthedocs.io/en/stable/webhooks.html#github](https://docs.readthedocs.io/en/stable/webhooks.html#github)
+
+TODO: Screenshoot
+
+Take care that you branch is properly mapped and that on each push to repository RTD will be automatically build
 
 ## 4. pygeoapi code structure
 
