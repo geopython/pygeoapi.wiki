@@ -189,14 +189,15 @@ and documentation in available on `build/html` as read the docs that can viewed 
 
 Github has very good support for RDT and you can use even use it on your personal repository on the issue that you are working on.
 
-First, you need to create an account on [read the docs](https://readthedocs.org/) > `Sign up`
+First, you need to create an account on [read the docs](https://readthedocs.org/)  `Sign up`
+
 Second, connect your read the docs account to Gihub on `admin control panel`
 
 ![CP_RTD](https://s3-eu-west-1.amazonaws.com/cdn.pbrd.co/images/JBx81ZF.png?o=1)
- 
-Third, you need to the webhook URL from RTD and then relate it  your personal repository setting.
 
-Instructions can be found here on how to set RTD on your personal repository: [https://docs.readthedocs.io/en/stable/webhooks.html#github](https://docs.readthedocs.io/en/stable/webhooks.html#github)
+This will allow you to choose the repository and branch from where RDT will import the documents and build them.
+
+If the process was successful it should not be necessary to precofigure the webhooks
 
 TODO: Screenshoot
 
