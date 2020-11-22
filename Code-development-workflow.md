@@ -51,7 +51,6 @@ pygeoapi follows the [PEP 8 — the Style Guide for Python Code](https://pep8.or
 * English words only, with proper description of functionality and/or content.
 * Follow OGC standard names (See: [4.1 pygeoapi API](#-4.1-pygeoapi-api))
 
-
 ### 3.2 Understandable code
 
 PEP8 style convention helps on readability, but code should **also** be understandable. This can be achieved by simple English variables, good comments, and consistency.    
@@ -62,11 +61,77 @@ PEP8 style convention helps on readability, but code should **also** be understa
 
 Source: [https://xkcd.com/1513/](https://xkcd.com/1513/) and [Geo-python](https://geo-python.github.io/site/master/notebooks/L3/gcp-3-pep8.html)
 
-### 3.4 Pydocs
+### 3.4 Code documentation 
 
-TODO
+Documentation is what makes or breaks a project, thou shall not say: "The code is already explanatory". If you wrote readable code it is already explanatory **BUT** you still have to indicate what it does, how it can made run and more important the inputs/outputs as python is a loosely type language.** Any pull request without proper code docstring is automatically rejected**
 
-### 3.5 Read the docs
+#### 3.4.1 Docstrings and reStructuredText
+
+pygeoapi uses python docstring and reStructuredText
+
+A good introduction to pydocs can be found in the links below:
+- [Stack abuse python docstrings](https://stackabuse.com/python-docstrings/)
+- [Documentation style guidelines](https://cwiki.apache.org/confluence/display/ARIATOSCA/Documentation+Style+Guidelines)
+
+Every single method/function/class should be documented using docstrings following reStructuredText (reST) syntax, for example:
+
+```python3
+class RasterioProvider(BaseProvider):
+    """Rasterio Provider"""
+
+    def __init__(self, provider_def):
+        """
+        Initialize object
+        :param provider_def: provider definition
+        :returns: pygeoapi.provider.rasterio_.RasterioProvider
+        """
+```
+
+Python packages should also have basic description  on their [`__init__.py`](https://github.com/geopython/pygeoapi/blob/master/pygeoapi/process/__init__.py) file e.g:
+
+```reST
+"""OGC process package, each process is an independent module"""
+```
+
+**Note:** Type hints are not yet supported
+
+### 3.4.2 Read the docs
+
+[Read the docs](https://readthedocs.org/) is a very popular documentation platform and used for [pygeoapi documentation](https://readthedocs.org/projects/pygeoapi/). If pydocs are properly written, read the docs (RTD) will automatically build the content, this step should be done before a pull request.
+
+RDT code is located on folder [docs](https://github.com/geopython/pygeoapi/tree/master/docs), with folder organization and file content defined as a python generic RDT project, before you proceed please read "How to set up your python projec docs for success (https://towardsdatascience.com/how-to-set-up-your-python-project-docs-for-success-aab613f79626)", to have an idea how things work.  
+
+pygeoapi RDT content is on folder [`pygeoapi/docs/source`](https://github.com/geopython/pygeoapi/tree/master/docs/source). `*.rst` files are the sources **where documentation should be written/updated**  
+
+Table of Contents (TOC), is defined on `[index.rst](https://raw.githubusercontent.com/geopython/pygeoapi/master/docs/source/index.rst)`
+
+```rst
+.. _index:
+
+.. image:: /_static/pygeoapi-logo.png
+   :scale: 50%
+   :alt: pygeoapi logo
+
+pygeoapi |release| documentation
+==================================
+
+:Author: the pygeoapi team
+:Contact: pygeoapi at lists.osgeo.org
+:Release: |release|
+:Date: |today|
+
+.. toctree::
+   :maxdepth: 4
+   :caption: Table of Contents
+   :name: toc
+
+   introduction
+   how-pygeoapi-works
+```
+
+The TOC names will the point to the individual `*rst`
+
+### 3.4.2 Building documentation
 
 TODO
 
@@ -78,7 +143,7 @@ pygeoapi code uses:
 - object oriented template approach
 - plugins approach 
 - EAFP (it’s easier to ask for forgiveness than permission)
-- Prefer DRY (Don't Repeat Yourself) but when necessary WET (Write Everything Twice)
+- Prefer **DRY** (Don't Repeat Yourself) but when necessary **WET** (Write Everything Twice)
 
 ### 4.2 pygeoapi API
 
