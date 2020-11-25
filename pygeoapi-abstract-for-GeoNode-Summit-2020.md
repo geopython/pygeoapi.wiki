@@ -1,5 +1,3 @@
-Presentation title: 
-Abstract: 
 # Title
 pygeoapi: a possible future GeoNode backend?
 
