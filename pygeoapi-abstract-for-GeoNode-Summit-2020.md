@@ -26,3 +26,4 @@ This presentation will provide an overview of pygeoapi, roadmap and possibilitie
 - Tom Kralidis (Open Source Geospatial Foundation tomkralidis@gmail.com)
 - Francesco Bartoli (Geobeyond Srl francesco.bartoli@geobeyond.it)
 - Angelos Tzotsos (Open Source Geospatial Foundation tzotsos@gmail.com)
+- Just van den Broecke (Just Objects B.V. justb4@gmail.com)
