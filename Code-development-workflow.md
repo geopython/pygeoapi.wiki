@@ -189,19 +189,37 @@ and documentation in available on `build/html` as read the docs that can viewed 
 
 Github has very good support for RDT and you can use even use it on your personal repository on the issue that you are working on.
 
-First, you need to create an account on [read the docs](https://readthedocs.org/)  `Sign up`
+First, you need to create an account on [read the docs](https://readthedocs.org/)  `Sign up`. You can (and should) use authentication using your gihub account, the following steps assume that you used your github account.
 
-Second, connect your read the docs account to Gihub on `admin control panel`
+Second, connect your read the docs account to Gihub on `admin > control panel`, `Connected services >  Connect to Github`
 
-![CP_RTD](https://s3-eu-west-1.amazonaws.com/cdn.pbrd.co/images/JBx81ZF.png?o=1)
+![RTD connect services](https://gist.githubusercontent.com/jorgejesus/202c68c0b9ae117966fc1936896b7e0e/raw/cad391e436fc0e58bf26e86c5eda65d6b46d4358/RTD_Connected_Services.png)
 
 This will allow you to choose the repository and branch from where RDT will import the documents and build them.
 
-If the process was successful it should not be necessary to precofigure the webhooks
+![Confirmation of service connection](https://gist.githubusercontent.com/jorgejesus/202c68c0b9ae117966fc1936896b7e0e/raw/fa54f08b1abde4a62f96270506f3b68738d24cf7/RTD_Connected_Services_Confirmed.png)
 
-TODO: Screenshoot
+If the process was successful it should not be necessary to preconfigure the webhooks.
 
-Take care that you branch is properly mapped and that on each push to repository RTD will be automatically build
+Third, on the dashboard (`Profile drop down > My projects`) click `Import a project`
+
+![Import a project](https://gist.githubusercontent.com/jorgejesus/202c68c0b9ae117966fc1936896b7e0e/raw/bb6c44e632d2999fcd221d9a7606e9d953cf0718/RDT_Import_a_Repository.png)
+
+And refesh for sync between RTD and Github. You should be able see your private pygeoapi project (`<username/pygeoapi>`), just add it
+
+As default RTD will build docs from master, **it is expected for you to work on your fork in a specific branch** (see: [Issues and branches](#issues-and-branches)), therefore RTD should be set to use the branch. 
+
+On the project details, give a name related to the issue that you are working on e.g `pygeoapi-532` (this will then part of the public URL), and tick `Edit advanced project options` 
+
+![Project details](https://gist.githubusercontent.com/jorgejesus/202c68c0b9ae117966fc1936896b7e0e/raw/4ff8855f1717ca288bd3af6fc061010776b847a0/RTD_Project_Details.png)
+
+On the advance options, **type** the name of working/default branch, and select `Python` as programming language
+
+![Project Extra Details](https://gist.githubusercontent.com/jorgejesus/202c68c0b9ae117966fc1936896b7e0e/raw/4ec2baa54f21f9097a52c58f56026d74fff71805/RTD_Project_Extra_Details.png)
+
+Finally, on the project page click on `Build project` and enjoy the automatization project, in a few minutes you will have your documenation online :), for this example it will be something like: [https://pygeoapi-532.readthedocs.io](https://pygeoapi-532.readthedocs.io/en/latest/)
+
+**Note:** Every time you push to the default branch RTD will update the online documentation.
 
 ## 4. pygeoapi code structure
 
@@ -213,7 +231,7 @@ pygeoapi code uses:
 - EAFP (it’s easier to ask for forgiveness than permission)
 - Prefer **DRY** (Don't Repeat Yourself) but when necessary **WET** (Write Everything Twice)
 
-### 4.2 pygeoapi API
+### 4.1 pygeoapi API
 
 The API structure is defined on [pygeoapi/apy.py](https://github.com/geopython/pygeoapi/blob/master/pygeoapi/api.py) module and `class API`, this is the projects's core. The method naming in `class API` is no coincidence, it follow [OGC API](https://ogcapi.ogc.org/) names and definitions, for example, in [OGC Features](https://github.com/opengeospatial/ogcapi-features) we have an endpoint defined as:
 
