@@ -185,13 +185,13 @@ The HTML pages are in build/html
 
 and documentation in available on `build/html` as read the docs that can viewed on a browser: `firefox build/html/index.html` 
 
-### 3.4.4 Personal RTD on Github (automatic build)
+### 3.4.4 Personal RTD on github (automatic build)
 
 Github has very good support for RDT and you can use even use it on your personal repository on the issue that you are working on.
 
-First, you need to create an account on [read the docs](https://readthedocs.org/)  `Sign up`. You can (and should) use authentication using your gihub account, the following steps assume that you used your github account.
+First, you need to create an account on [read the docs](https://readthedocs.org/)  `Sign up`. You can (and should) use authentication using your github account, the following steps assume that you used your github account.
 
-Second, connect your read the docs account to Gihub on `admin > control panel`, `Connected services >  Connect to Github`
+Second, connect your read the docs account to github on `admin > control panel`, `Connected services >  Connect to Github`
 
 ![RTD connect services](https://gist.githubusercontent.com/jorgejesus/202c68c0b9ae117966fc1936896b7e0e/raw/cad391e436fc0e58bf26e86c5eda65d6b46d4358/RTD_Connected_Services.png)
 
@@ -205,7 +205,7 @@ Third, on the dashboard (`Profile drop down > My projects`) click `Import a proj
 
 ![Import a project](https://gist.githubusercontent.com/jorgejesus/202c68c0b9ae117966fc1936896b7e0e/raw/bb6c44e632d2999fcd221d9a7606e9d953cf0718/RDT_Import_a_Repository.png)
 
-And refesh for sync between RTD and Github. You should be able see your private pygeoapi project (`<username/pygeoapi>`), just add it
+And refresh for sync between RTD and Github. You should be able see your private pygeoapi project (`<username/pygeoapi>`), just add it
 
 As default RTD will build docs from master, **it is expected for you to work on your fork in a specific branch** (see: [Issues and branches](#issues-and-branches)), therefore RTD should be set to use the branch. 
 
@@ -223,11 +223,11 @@ Finally, on the project page click on `Build project` and enjoy the automatizati
 
 ## 4. pygeoapi code structure
 
-pygeoapi code uses:
+pygeoapi code uses or implements:
 
 - an API first approach that is wrapped by a web framework ([Flask](https://flask.palletsprojects.com/en/1.1.x/) or [Starlette](https://www.starlette.io/)), 
-- object oriented template approach
-- plugins approach 
+- Object oriented template pattern
+- Plugins 
 - EAFP (it’s easier to ask for forgiveness than permission)
 - Prefer **DRY** (Don't Repeat Yourself) but when necessary **WET** (Write Everything Twice)
 
@@ -277,6 +277,78 @@ def openapi():
         openapi = yaml_load(ff)
 ```
 
+### 4.3 Object oriented template pattern
+
+pygeoapi code is object oriented (classes), and implements a template method pattern [Wikipedia: template method pattern](https://en.wikipedia.org/wiki/Template_method_pattern). Template method pattern is normally used on code base that implement multiple components that have an overlap  functionality, behavior or properties.
+
+The [provider package](https://github.com/geopython/pygeoapi/tree/master/pygeoapi/provider) contains the following modules:
+
+```
+.
+├── __init__.py
+├── base.py
+├── elasticsearch_.py
+├── geojson.py
+:
+```
+
+`base.py` module contains a parent classes that will be used on the specific data provider modules (e.g geojson.py).
+
+```python3
+#base.py
+class BaseProvider:
+    """generic Provider ABC"""
+
+    def __init__(self, provider_def):
+    :
+    
+    def get_fields(self):
+        raise NotImplementedError()
+    def write(self, options={}, data=None):
+        raise NotImplementedError()
+
+```
+
+`class BaseProvider` is the template that creates the specific classes for each different data provider, this template contains all methods necessary.
+
+You can see the base class being extended on module `geojson.py`(https://github.com/geopython/pygeoapi/blob/master/pygeoapi/provider/geojson.py)
+
+```python3
+from pygeoapi.provider.base import BaseProvider, ProviderItemNotFoundError
+
+class GeoJSONProvider(BaseProvider):
+    """Provider class backed by local GeoJSON files
+    :
+    def get_fields(self):
+         if os.path.exists(self.data):
+            with open(self.data) as src:
+                data = json.loads(src.read())
+            fields = {}
+            for f in data['features'][0]['properties'].keys():
+                fields[f] = 'string'
+            return fields
+```
+
+Checking class `GeoJSONProvider` **there isn't a write method**, if pygeoapi tries to call method write it will end up in the base class and triggering a  `raise NotImplementedError()` that will be properly addressed by pygeoapi API.
+
+This is the pygeoapi code approach, **base classes defining precisely what it is expected** and avoiding duplication.
+
+Doubts!? Check these links:
+
+- [Template Method – Python Design Patterns](https://www.geeksforgeeks.org/template-method-python-design-patterns/)
+- [Template Method and Strategy Design patterns in Python](https://compscithoughts.wordpress.com/2010/12/21/template-method-and-strategy-design-patterns-in-python/)
+
+
+### 4.4 Plugins
+
+TODO:
+
+### 4.5 EAFP versus  LBLYL 
+
+TODO:
+
+### 4.6 DRY versus WET
+
 ## 5. code/functionality testing 
 
 pygeoapi project implements test driven development see:([advantages-of-test-driven-development](https://apiumhub.com/tech-blog-barcelona/advantages-of-test-driven-development/))   
@@ -296,3 +368,8 @@ python -m pytest tests/test_api.py
 ```
 
 This is the first step to determine if developed code can properly integrate pygeoapi and it doesn't affect pre-existing code and functionality
+
+### 6 CI/CD pipeline
+TODO
+
+https://imgs.xkcd.com/comics/automation.png 
