@@ -311,10 +311,10 @@ class BaseProvider:
 
 `class BaseProvider` is the template that creates the specific classes for each different data provider, this template contains all methods necessary.
 
-You can see the base class being extended on module `geojson.py`(https://github.com/geopython/pygeoapi/blob/master/pygeoapi/provider/geojson.py)
+You can see the base class being extended on module [geojson.py](https://github.com/geopython/pygeoapi/blob/master/pygeoapi/provider/geojson.py)
 
 ```python3
-from pygeoapi.provider.base import BaseProvider, ProviderItemNotFoundError
+from pygeoapi.provider.base import BaseProvider
 
 class GeoJSONProvider(BaseProvider):
     """Provider class backed by local GeoJSON files
