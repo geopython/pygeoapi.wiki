@@ -16,6 +16,8 @@ Check the github tutorial on how fork and sync: [fork-a-repo](https://help.githu
 pygeoapi-master ---FORK---> pygeoapi-user001-master     
 ```
 
+***
+
 ## 2. Issues and branches
 
 Github issues should be related to bugs, new feature requests, blue sky research etc. For bug reporting please follow the guideline [what to put in your bug report](https://github.com/geopython/pygeoapi/blob/master/CONTRIBUTING.md#what-to-put-in-your-bug-report)
@@ -32,6 +34,8 @@ pygeoapi-master ---FORK---> pygeoapi-user001-master
 ```
 git remote add upstream https://github.com/geopython/pygeoapi.git
 ```
+
+***
 
 ## 3. Code development
 
@@ -221,6 +225,9 @@ Finally, on the project page click on `Build project` and enjoy the automation p
 
 **Note:** Every time you push to the default branch RTD will update the online documentation.
 
+
+***
+
 ## 4. pygeoapi code structure
 
 pygeoapi code uses or implements:
@@ -377,6 +384,8 @@ PLUGINS = {
 
 The plugins structure is `PLUGINS->(MODULE)->(TYPE=>CODE_LOCATION)`
 
+Read the [pygeoapi docs on plugins](https://docs.pygeoapi.io/en/stable/plugins.html) everything for full detail explanation
+
 
 ### 4.5 EAFP versus LBLYL (Exceptions usage) 
 
@@ -436,12 +445,16 @@ More on WET/DRY reasoning:
 - [All Dried Up](https://medium.com/@cp.wyszynski/all-dried-up-bc255c658414)
 - [Thread on Dry and Wet principles](https://www.sololearn.com/Discuss/2108799/what-s-the-dry-and-wet-principles)
 
+![XKCD code quality strip](https://imgs.xkcd.com/comics/code_quality.png )
+
+
+***
 
 ## 5. code/functionality testing 
 
-pygeoapi project implements test driven development see:([advantages-of-test-driven-development](https://apiumhub.com/tech-blog-barcelona/advantages-of-test-driven-development/))   
+pygeoapi project implements test driven development (TDD), on the development workflow try to first write a test unit that fails, write the pygeoapi code and keep on going until the test unit passes. A very detailed TDD workflow development can be found [here](https://www.tmap.net/wiki/test-driven-development),and [extra advantages](https://apiumhub.com/tech-blog-barcelona/advantages-of-test-driven-development/) 
 
-pygeoapi has 3 levels of code/functionality: local and remote
+code testing is done local on the user computer and then later also on the CI/CD pipeline. Please take it seriously, you will be surprised where code can break.....
 
 ### 5.1 code testing - local
 
@@ -449,15 +462,31 @@ pygeopapi uses pytest for unit testing based on the [pygeoapi testing documentat
 
 Tests are on folder `/tests` and each python module (`*.py`) bundles several tests based on global functionality or system, root folder contains the `pytest.ini` that env variables. 
 
-After code develop, unit test **SHOULD** be implemented (a bit ok common sense...is also good). New code should have new unit tests and pytest should be run locally to determine that things are OK, for example: 
+New code should have new unit tests and pytest should be run locally to determine that things are OK, for example: 
 
 ```python
 python -m pytest tests/test_api.py
 ```
 
-This is the first step to determine if developed code can properly integrate pygeoapi and it doesn't affect pre-existing code and functionality
+test code is grouped into modules with the name convention: `test_<SYSTEM>_*`, with dummy or specific config files on `/test`. Supporting the test code we have multiple datasets with share-friendly licences on subfolder `test/data`. If your test require extra data please add it but always small datasets. 
+
+Having properly pytest is the first step to determine if developed code can properly integrate pygeoapi and accepted in a pull request
+
+***
 
 ### 6 CI/CD pipeline
-TODO
+
+pygeoapi implements [travis](https://travis-ci.org/) as CI/CD, as  good practice it is recommended that your working branch uses travis to build pygeoapi on every push you do, and then later on the pull request. Building of pygeoapi is a second level test/integration after local code testing.
+To start running travis: 
+
+- Sign in or up on [https://travis-ci.org/](https://travis-ci.org/) with your github account. Give permission to access github
+- Click on your `profiles picture > settings`
+- Sync your repositories on `Left panel > sync account`, You should see all your personal github repositories
+- Activate `pygeoapi`, this will send you to build dashboard.
+- Everyime you push to your working branch and/or master Travis will build pygeoapi and hopelly you will get a green screen like this
+
+![Travis dashboard](https://gist.githubusercontent.com/jorgejesus/202c68c0b9ae117966fc1936896b7e0e/raw/08d8944e5e73c427a6cf8b50d80d4b29a7bdd817/Travis_Build_Dashboard.png)
+
+TODO: travis.yml
 
 https://imgs.xkcd.com/comics/automation.png 
