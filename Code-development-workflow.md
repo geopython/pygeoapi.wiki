@@ -217,7 +217,7 @@ On the advance options, **type** the name of working/default branch, and select 
 
 ![Project Extra Details](https://gist.githubusercontent.com/jorgejesus/202c68c0b9ae117966fc1936896b7e0e/raw/4ec2baa54f21f9097a52c58f56026d74fff71805/RTD_Project_Extra_Details.png)
 
-Finally, on the project page click on `Build project` and enjoy the automatization project, in a few minutes you will have your documenation online :), for this example it will be something like: [https://pygeoapi-532.readthedocs.io](https://pygeoapi-532.readthedocs.io/en/latest/)
+Finally, on the project page click on `Build project` and enjoy the automation project, in a few minutes you will have your documenation online :), for this example it will be something like: [https://pygeoapi-532.readthedocs.io](https://pygeoapi-532.readthedocs.io/en/latest/)
 
 **Note:** Every time you push to the default branch RTD will update the online documentation.
 
@@ -338,16 +338,104 @@ Doubts!? Check these links:
 - [Template Method – Python Design Patterns](https://www.geeksforgeeks.org/template-method-python-design-patterns/)
 - [Template Method and Strategy Design patterns in Python](https://compscithoughts.wordpress.com/2010/12/21/template-method-and-strategy-design-patterns-in-python/)
 
-
 ### 4.4 Plugins
 
-TODO:
+Currently pygeoapi supports the following plugins:
 
-### 4.5 EAFP versus  LBLYL 
+- provider (data provider loading)
+- formatter (export formats loading)
+- process (available processes)
 
-TODO:
+plugin functionality is called in the `api.py` and only the necessary plugins will be loaded on bases of the configuration yaml file, for example :
+
+```python3
+#api.py
+from pygeoapi.plugin import load_plugin
+p = load_plugin('provider', get_provider_by_type(
+                            collections[k]['providers'], 'feature'))
+```
+And then up for the code on `api.py` to implement it.
+
+Plugin code location is on module `plugin.py` (of course), and it is basically a class loader for other modules. 
+
+```python3
+#: formatters and processes available
+PLUGINS = {
+    'provider': {
+        'CSV': 'pygeoapi.provider.csv_.CSVProvider',
+        'Elasticsearch': 'pygeoapi.provider.elasticsearch_.ElasticsearchProvider',  # noqa
+        'GeoJSON': 'pygeoapi.provider.geojson.GeoJSONProvider',
+        'OGR': 'pygeoapi.provider.ogr.OGRProvider',
+:  
+:
+ },
+    'formatter': {
+        'CSV': 'pygeoapi.formatter.csv_.CSVFormatter'
+    }
+}
+```
+
+The plugins structure is `PLUGINS->(MODULE)->(TYPE=>CODE_LOCATION)`
+
+
+### 4.5 EAFP versus LBLYL (Exceptions usage) 
+
+Python language is oriented to EAFP (it's Easier to Ask for Forgi1veness that Permission) instead of LBLYL (Look Before You Jump), this basically drills down to use of exceptions on code.
+
+EAFP states that you should try something and if it fails to deal with the error:
+
+```python3
+#pygeoapi.provider.rasterio_.RasterioProvider
+import rasterio
+from pygeoapi.provider.base import ProviderConnectionError
+ try:
+     self._data = rasterio.open(self.data)
+:
+ except Exception as err:
+            LOGGER.warning(err)
+            raise ProviderConnectionError(err)    
+```
+
+In the above example the code tries to open the data source and if it this raises an error it will catch the exception, logs it and re-raise the exception as a `ProviderConnectionError`, there was a problem and we asked forgiveness on the exception code section.
+
+Using a LBLYL approach the could would be:
+
+```
+import os
+if os.access(self.data, os.R_OK):
+   self._data = rasterio.open(self.data) 
+else:
+    LOGGER.warning(err) 
+    raise ProviderConnectionError(err)
+```
+
+Python's benevolent dictator for life disagrees with the motivation ([you can read it here](https://mail.python.org/pipermail/python-dev/2014-March/133118.html)), but Explicit is better than implicit and Don't Repeat Yourself (DRY)
+
+For more info on EAFP versus LBLYL:
+- [Idiomatic Python: EAFP versus LBYL](https://devblogs.microsoft.com/python/idiomatic-python-eafp-versus-lbyl/)
+- [What is the EAFP principle in Python](https://stackoverflow.com/questions/11360858/what-is-the-eafp-principle-in-python)
 
 ### 4.6 DRY versus WET
+
+Object oriented template pattern (class abstraction), plugins and EAFP are used to prevent repetition of code implementation, aka Don't Repeat Yourself. Orthogonality (in computer science definition) we have  WET (Write Everything Twice) that promotes code duplication when ever necessary or efficient
+
+pygeoapi is required to be packed and implemented on systems that have dependency/package distribution limitations this also forces WET implementation on code base. For example the code below is a good example of WET that is being implemented, since we are only reliable on the [datatime](https://docs.python.org/3/library/datetime.html) library and not taking advantage of [pendulum](https://pendulum.eustace.io/) 
+
+```python3
+#api.py
+ if te['begin'] is not None and datetime_begin != '..':
+                if datetime_begin < te['begin']:
+                    datetime_invalid = True
+```
+
+At the end of the day, **DRY and WET should be implemented side by side and are not complete opposites...but let keep the code dry and lean**.
+
+More on WET/DRY reasoning:
+
+- [When Dry doesn't work go Wet](https://medium.com/better-programming/when-dry-doesnt-work-go-wet-6befda0444bf)
+- [All Dried Up](https://medium.com/@cp.wyszynski/all-dried-up-bc255c658414)
+- [Thread on Dry and Wet principles](https://www.sololearn.com/Discuss/2108799/what-s-the-dry-and-wet-principles)
+
 
 ## 5. code/functionality testing 
 
