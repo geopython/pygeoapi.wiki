@@ -1,3 +1,7 @@
+# TL;DR
+
+NOT SO FAST !!! First scroll and see if there is something unknown to you and then check the TL;RD at the end...
+
 # Code development workflow
 
 Code workflow is the sequential steps and procedures that are implemented by the pygeoapi project for code development, testing and implementation. This is a more structured sequential description comparing with contribution guidelines.
@@ -456,7 +460,7 @@ pygeoapi project implements test driven development (TDD), on the development wo
 
 code testing is done local on the user computer and then later also on the CI/CD pipeline. Please take it seriously, you will be surprised where code can break.....
 
-### 5.1 code testing - local
+### 5.1 Code testing - local
 
 pygeopapi uses pytest for unit testing based on the [pygeoapi testing documentation](https://docs.pygeoapi.io/en/latest/development.html#testing)
 
@@ -474,7 +478,7 @@ Having properly pytest is the first step to determine if developed code can prop
 
 ***
 
-### 6 CI/CD pipeline
+### 6. CI/CD pipeline
 
 pygeoapi implements [travis](https://travis-ci.org/) as CI/CD, as  good practice it is recommended that your working branch uses travis to build pygeoapi on every push you do, and then later on the pull request. Building of pygeoapi is a second level test/integration after local code testing.
 To start running travis: 
@@ -483,10 +487,18 @@ To start running travis:
 - Click on your `profiles picture > settings`
 - Sync your repositories on `Left panel > sync account`, You should see all your personal github repositories
 - Activate `pygeoapi`, this will send you to build dashboard.
-- Everyime you push to your working branch and/or master Travis will build pygeoapi and hopelly you will get a green screen like this
+- Everyime you push to your working branch and/or master Travis will build pygeoapi and hopefully you will get a green screen like this
 
 ![Travis dashboard](https://gist.githubusercontent.com/jorgejesus/202c68c0b9ae117966fc1936896b7e0e/raw/08d8944e5e73c427a6cf8b50d80d4b29a7bdd817/Travis_Build_Dashboard.png)
 
-TODO: travis.yml
+Travis configuration/implementation is defined on `.travis.yml` (at root level). There we have definition of python versions to use on testing, docker images to use advance data systems like ElasticSearch, code quality checks etc etc. If you are just doing small code changes on pygeoapi likely you will not need to change anything on the file. If you are writing a full data provider implementation for database XPTO, then submit a new `.travis.yml` on your pull request.
+
+Check the following tutorials:
+- [Travis tutorial](https://docs.travis-ci.com/user/tutorial/)
+- [Travis CI build pipeline](https://www.baeldung.com/travis-ci-build-pipeline)
 
 https://imgs.xkcd.com/comics/automation.png 
+
+### 7. TL;DR
+
+TODO: 
