@@ -526,4 +526,4 @@ https://imgs.xkcd.com/comics/automation.png
 - Update content and code based on review
 
 
-Yes, it the TL;DR is more or the the contributing guidelines [CONTRIBUTING.md](https://github.com/geopython/pygeoapi/blob/master/CONTRIBUTING.md
+Yes, it the TL;DR is more or the the contributing guidelines [CONTRIBUTING.md](https://github.com/geopython/pygeoapi/blob/master/CONTRIBUTING.md)
