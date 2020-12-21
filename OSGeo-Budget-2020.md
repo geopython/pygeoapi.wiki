@@ -19,3 +19,4 @@ January 2020: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo
 - February 2020: 2019 hosting costs: 42
 - March 2020: DNS hosting (2020-2023 [3 years]) 90
 
+- **TOTAL: 322/500**
