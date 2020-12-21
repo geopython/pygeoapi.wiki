@@ -4,11 +4,10 @@ NOT SO FAST !!! First scroll and see if there is something unknown to you and th
 
 # Code development workflow
 
-Code workflow is the sequential steps and procedures that are implemented by the pygeoapi project for code development, testing and implementation. This is a more structured sequential description comparing with contribution guidelines.
+Code workflow is the sequential steps and procedures necessary for code development, testing and implementation. 
 
 pygeoapi contributions guidelines and instruction on how to submit tickets are found on this page [CONTRIBUTING.md](https://github.com/geopython/pygeoapi/blob/master/CONTRIBUTING.md).
 
-Check it to understand development workflow. 
 
 ## 1. Forking
 
@@ -478,7 +477,18 @@ Having properly pytest is the first step to determine if developed code can prop
 
 ***
 
-### 6. CI/CD pipeline
+### 6. Flake8 - Check code style
+
+[Flake8](https://flake8.pycqa.org/en/latest/) is a code style checker, it will check for several of PEP8 requirements. You can do it file by file or just in bulk:
+
+```python
+find . -type f -name "*.py" | xargs flake8
+```
+
+All code for PR has to be clean. Exceptionally inline ignoring errors can be added to the code 
+See [inline ignoring errors](https://flake8.pycqa.org/en/3.1.1/user/ignoring-errors.html#in-line-ignoring-errors)
+
+### 7. CI/CD pipeline
 
 pygeoapi implements [travis](https://travis-ci.org/) as CI/CD, as  good practice it is recommended that your working branch uses travis to build pygeoapi on every push you do, and then later on the pull request. Building of pygeoapi is a second level test/integration after local code testing.
 To start running travis: 
@@ -499,6 +509,17 @@ Check the following tutorials:
 
 https://imgs.xkcd.com/comics/automation.png 
 
-### 7. TL;DR
+### 8. TL;DR
 
-TODO: 
+- Join us on [gitter](https://gitter.im/geopython/pygeoapi) 
+- Fork pygeoapi into your private repository
+- Pick or create an issue number
+- Create a branch on your fork with a naming convention related to working issue
+- Create pytest and code
+- Check if tests pass, flake8 everything
+- Write the docs 
+- Make a pull request
+- Update content and code based on review
+
+
+Yes, it the TL;DR is more or the the contributing guidelines [CONTRIBUTING.md](https://github.com/geopython/pygeoapi/blob/master/CONTRIBUTING.md
