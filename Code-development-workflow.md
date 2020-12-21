@@ -488,6 +488,8 @@ find . -type f -name "*.py" | xargs flake8
 All code for PR has to be clean. Exceptionally inline ignoring errors can be added to the code 
 See [inline ignoring errors](https://flake8.pycqa.org/en/3.1.1/user/ignoring-errors.html#in-line-ignoring-errors)
 
+***
+
 ### 7. CI/CD pipeline
 
 pygeoapi implements [travis](https://travis-ci.org/) as CI/CD, as  good practice it is recommended that your working branch uses travis to build pygeoapi on every push you do, and then later on the pull request. Building of pygeoapi is a second level test/integration after local code testing.
@@ -508,6 +510,8 @@ Check the following tutorials:
 - [Travis CI build pipeline](https://www.baeldung.com/travis-ci-build-pipeline)
 
 https://imgs.xkcd.com/comics/automation.png 
+
+***
 
 ### 8. TL;DR
 
