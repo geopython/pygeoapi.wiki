@@ -4,9 +4,9 @@ All amounts are in USD
 
 # Request
 
-January 2021: as an OSGeo Community Project, pygeoapi requests TBD for 2021, to cover:
+January 2021: as an OSGeo Community Project, pygeoapi requests 1150 for 2021, to cover:
 
-- demo hosting: 100
+- demo hosting and domain management: 150
 - OSGeo incubation: 500
 - attendance to code sprints: 500
 
