@@ -22,11 +22,11 @@ Retrieving vector tiles from OGC API - Tiles implementations using pygeoapi (Fra
 
 ## Practical work: Building OGC API – Processes implementations
 
-Publishing your Python code as OGC API - Processes using pygeoapi (Tom Kralidis, Paul van Genuchten ) (40 minutes)
+Publishing your Python code as OGC API - Processes using pygeoapi (Tom Kralidis ) (40 minutes)
 
 ## Practical work: Building OGC API – Records implementations
 
-Publishing your geospatial metadata with pygeoapi (Tom Kralidis, (40 minutes)
+Publishing your geospatial metadata with pygeoapi (Tom Kralidis, Paul van Genuchten (40 minutes)
 
 # Authors affiliation
 
