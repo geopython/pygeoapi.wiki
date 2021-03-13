@@ -16,3 +16,4 @@ This presentation will provide and update on current status and latest developme
 - Francesco Bartoli (Geobeyond Srl francesco.bartoli@geobeyond.it)
 - Angelos Tzotsos (Open Source Geospatial Foundation tzotsos@gmail.com)
 - Just van den Broecke (Just Objects B.V. justb4@gmail.com)
+- Paul van Genuchten (GeoCat B.V. paul.vangenuchten@geocat.net)
