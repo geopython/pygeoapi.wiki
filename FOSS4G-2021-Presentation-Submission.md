@@ -6,9 +6,9 @@ pygeoapi project status 2021
 
 ## Abstract
 
-pygeoapi is an OGC API Reference Implementation.  Implemented in Python, pygeoapi supports many other OGC APIs via the Flask web framework and a fully integrated OpenAPI capability. Lightweight, easy to deploy and cloud-ready, pygeoapi's architecture facilitates publishing datasets and processes from multiple sources.
+pygeoapi is an OGC API Reference Implementation for Features.  Implemented in Python, pygeoapi supports many other OGC APIs via a core agnostic API, different web frameworks (Flask, Starlette, Django) and a fully integrated OpenAPI capability. Lightweight, easy to deploy and cloud-ready, pygeoapi's architecture facilitates publishing datasets and processes from multiple sources.
 
-This presentation will provide and update on current status and latest developments, including the implementation of numerous new OGC APIs including gridded/coverage data (OGC API - Coverages), search (OGC API - Records), vector/map tiles (OGC API - Tiles), and Environmental Data Retrieval (EDR API).
+This presentation will provide an update on the current status and latest developments, including the implementation of numerous new OGC APIs including gridded/coverage data (OGC API - Coverages), search (OGC API - Records), vector/map tiles (OGC API - Tiles), and Environmental Data Retrieval (EDR API).
 
 # Authors
 
