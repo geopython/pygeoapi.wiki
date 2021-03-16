@@ -82,7 +82,6 @@ Push updates
 ```bash
 git commit -m 'update release' docs/download.md
 git push origin master
-mkdocs gh-deploy --force -m 'update release'
 ```
 
 #### Step 7
