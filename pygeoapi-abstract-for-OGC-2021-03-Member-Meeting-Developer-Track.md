@@ -32,6 +32,7 @@ Publishing your geospatial metadata with pygeoapi (Tom Kralidis, Paul van Genuch
 
 - [slides](https://docs.google.com/presentation/d/13A5QfSgepiOmd4ttjr376MjRKgx2zdJaty0LPXgqkQk)
 - [documentation](https://docs.google.com/document/d/1rdGBJj0MBbeDNoF9mvuaoTnDmhmuYhfnvocRbhcdZGg)
+- [sample process example](https://gist.github.com/tomkralidis/fcce80919d4e39b11a735544a552b814)
 
 # Authors affiliation
 
