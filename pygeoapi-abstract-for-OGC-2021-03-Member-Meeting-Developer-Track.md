@@ -28,6 +28,11 @@ Publishing your Python code as OGC API - Processes using pygeoapi (Tom Kralidis)
 
 Publishing your geospatial metadata with pygeoapi (Tom Kralidis, Paul van Genuchten) (40 minutes)
 
+# Materials
+
+- [slides](https://docs.google.com/presentation/d/13A5QfSgepiOmd4ttjr376MjRKgx2zdJaty0LPXgqkQk)
+- [documentation](https://docs.google.com/document/d/1rdGBJj0MBbeDNoF9mvuaoTnDmhmuYhfnvocRbhcdZGg)
+
 # Authors affiliation
 
 - Tom Kralidis (Open Source Geospatial Foundation tomkralidis@gmail.com)
