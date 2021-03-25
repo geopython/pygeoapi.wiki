@@ -133,5 +133,18 @@ https://pygeoapi.io
 
 ### Step 9
 
+Create a release on GitHub.
+
+- Go to https://github.com/geopython/pygeoapi/releases
+- Click 'Draft a new release'
+- Under 'Tag Version' add the relevant release tag (x.y.z)
+- Release title should be `pygeoapi x.y.z`
+- Release description should be:
+  - major or minor releases: `pygeoapi x.y.z has been released. See the [release announcement](URL) for more information.`
+    - `URL` should be a link to the announcement made on the pygeoapi mailing list
+  - patch/bugfix releases:  `pygeoapi x.y.z has been released.  This release is a maintenance/bugfix release.`
+
+### Step 10
+
 Update version in master back to dev (x.y.dev0)
 
