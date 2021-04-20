@@ -1,5 +1,4 @@
 ## Previously submitted presentation/workshop abstracts
-* [ApacheCon-2021](pygeoapi-abstract-for-ApacheCon-2021)
 * [FOSS4G 2021 Presentation Submission](FOSS4G-2021-Presentation-Submission)
 * [OGC March 2021 Member Meeting Developer Track](pygeoapi-abstract-for-OGC-2021-03-Member-Meeting-Developer-Track)
 * [GeoNode Summit 2020](pygeoapi-abstract-for-GeoNode-Summit-2020)
