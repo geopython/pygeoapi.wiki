@@ -6,6 +6,7 @@ Welcome to the pygeoapi wiki!
 * [Sponsorship](Sponsorship)
 * [Release Management](ReleaseManagement)
 * [OGC Compliance](OGCCompliance)
+* [OSGeo Incubation](OSGeoIncubation)
 * [Design](Design)
 * [Technical Infrastructure](Technical-Infrastructure)
 * [Code development workflow](Code-development-workflow)
