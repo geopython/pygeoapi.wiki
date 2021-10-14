@@ -10,7 +10,7 @@ The project representative and mentor (TODO: TBD) will use this template to info
 
 - Has the project been approved for incubation by the OSGeo board?
 
-    Yes (http://lists.osgeo.org/pipermail/incubator/2013-March/002167.html).
+    Not yet
 
 - Has an Incubation Mentor been assigned to the project?
 
