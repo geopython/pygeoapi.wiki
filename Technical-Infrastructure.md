@@ -6,7 +6,7 @@ Twitter | https://twitter.com/pygeoapi | [PSC](https://pygeoapi.io/community/psc
 Read the Docs | https://pygeoapi.readthedocs.io (CNAME from https://docs.pygeoapi.io) | @jorgejesus, @justb4, @tomkralidis
 Demo Server | https://demo.pygeoapi.io (runs https://github.com/geopython/demo.pygeoapi.io) via [hetzner.de](https://www.hetzner.de) | @justb4
 Source Code Management, wiki, issues | https://github.com/geopython/pygeoapi | @pygeoapi-team
-Continuous Integration | https://travis-ci.org/#!/geopython/pygeoapi | @tomkralidis
+Continuous Integration | https://github.com/geopython/pygeoapi/actions | @tomkralidis
 Mailing List | https://lists.osgeo.org/mailman/listinfo/pygeoapi via OSGeo | @kalxas
 Gitter |  https://gitter.im/geopython/pygeoapi | @tomkralidis
 IRC |  irc://irc.freenode.net#pygeoapi, irc://irc.freenode.net#pygeoapi-activity | @jmckenna
