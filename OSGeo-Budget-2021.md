@@ -7,12 +7,12 @@ All amounts are in USD
 January 2021: as an OSGeo Community Project, pygeoapi requests 1150 for 2021, to cover:
 
 - demo hosting and domain management: 150
-- OSGeo incubation: 500
+- OSGeo incubation: 150
 - attendance to code sprints: 500
 
 # Allocation
 
-TBD
+January 2021: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2021#Community_Projects) of 300
 
 # Actual
 
