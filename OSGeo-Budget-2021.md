@@ -16,6 +16,7 @@ January 2021: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo
 
 # Actual
 
-TBD
+- December 2021: 2021 hosting costs: 132
 
-- **TOTAL: TBD**
+
+**TOTAL: 132/300**
