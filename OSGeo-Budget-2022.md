@@ -4,10 +4,11 @@ All amounts are in USD
 
 # Request
 
-January 2022: as an OSGeo Incubating Project, pygeoapi requests 2100 for 2022, to cover:
+January 2022: as an OSGeo Incubating Project, pygeoapi requests 1150 for 2022, to cover:
 
-- demo hosting: 100
-- code sprint/OSGeo incubation: 2000
+- demo hosting: 150
+- code sprint: 500
+- OSGeo incubation: 500
 
 # Allocation
 
