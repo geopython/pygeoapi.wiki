@@ -146,7 +146,8 @@ Create a release on GitHub.
 
 ### Step 10
 
-Refresh zenodo/DOI
+Refresh Zenodo/DOI
+
 - Go to https://zenodo.org/account/settings/
 - Click "Sync now"
 - See newly minted DOI based on new pygeoapi version
