@@ -14,3 +14,4 @@ UbuntuGIS Packaging | https://launchpad.net/~ubuntugis/+archive/ubuntu/ubuntugis
 Stack Overflow | https://stackoverflow.com/questions/tagged/pygeoapi | @isedwards
 PyPI | https://pypi.python.org/pypi/pygeoapi | @tomkralidis
 Open Hub| https://www.openhub.net/p/pygeoapi | @tomkralidis
+Zenodo (DOI)| https://zenodo.org/account/settings/github/repository/geopython/pygeoapi | @tomkralidis
