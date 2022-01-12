@@ -146,5 +146,18 @@ Create a release on GitHub.
 
 ### Step 10
 
+Refresh zenodo/DOI
+- Go to https://zenodo.org/account/settings/
+- Click "Sync now"
+- See newly minted DOI based on new pygeoapi version
+- update pygeoapi README
+  - click on "Get the DOI badge!"
+  - copy the Markdown
+  - update `README.md`
+  - `git commit -m 'update DOI' README.md && git push origin master`
+
+
+### Step 11
+
 Update version in master back to dev (x.y.dev0)
 
