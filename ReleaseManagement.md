@@ -8,7 +8,7 @@ The following are step by step instructions on how to package a release.
 Make sure the source builds and works locally, and the docs build with no errors
 
 #### Step 2
-Make sure the source passes Travis CI, OGC CITE tests and unit tests
+Make sure the source passes GitHub Pages CI, OGC CITE tests and unit tests
 
 #### Step 3
 Create a release tag against master:
