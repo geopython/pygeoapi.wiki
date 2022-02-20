@@ -5,26 +5,16 @@ Title: Diving into pygeoapi
 
 URL: https://pygeoapi.io
 
-Description: pygeoapi is an OGC Reference Implementation supporting numerous [OGC API](https://ogcapi.ogc.org) specifications.  Lightweight, easy to deploy and cloud-ready, pygeoapi's architecture facilitates publishing datasets and processes from multiple data sources to the Web.  This tutorial will cover publishing geospatial data to the Web, and using the API from QGIS, OWSLib and a web browser.  pygeoapi supports the following OGC API standards:
+Description: pygeoapi is an OGC Reference Implementation supporting numerous [OGC API](https://ogcapi.ogc.org) specifications.  Lightweight, easy to deploy and cloud-ready, pygeoapi's architecture facilitates publishing datasets and processes from multiple data sources to the Web, following the OGC API suite of standards.  This tutorial will cover publishing geospatial data to the Web, and using the API from QGIS, OWSLib and a web browser, covering the following OGC API specifications:
 
 - OGC API - Features (OAFeat)
+- OGC API - Records (OARec)
 - OGC API - Coverages (OACov)
 - OGC API - Processes (OAProc)
+- OGC API - Tiles (OATiles)
+- OGC API - Environmental Data Retrieval (EDR)
 - SpatioTemporal Asset Catalog (STAC)
 
-# Tutorial plan
-
-## Session 1 (45 minutes)
-- install and configuration
-- pygeoapi tour
-- publishing vector data
-
-## Session 2 (45 minutes)
-
-- publishing raster data
-- publishing files to a STAC Catalog
-- using pygeoapi in QGIS
-- using pygeoapi with Jupyter and OWLSib
 
 # Authors affiliation
 
