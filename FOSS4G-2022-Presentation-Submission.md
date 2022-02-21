@@ -13,3 +13,6 @@ This presentation will provide an update on the current status, latest developme
 # Authors
 
 - Tom Kralidis (Open Source Geospatial Foundation tomkralidis@gmail.com)
+- Francesco Bartoli (Geobeyond Srl francesco.bartoli@geobeyond.it)
+- Angelos Tzotsos (Open Source Geospatial Foundation tzotsos@gmail.com)
+- Just van den Broecke (Just Objects B.V. justb4@gmail.com)
