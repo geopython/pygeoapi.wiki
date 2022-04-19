@@ -132,7 +132,7 @@ This list is of essentially everyone who would need to agree to relicense the pr
 Copyright holder review is done as an automated process:
 
 ```bash
-find . -name "*.py" | xargs egrep  -i -H '(.+)Copyright \(c\) 20.. (.+)'|awk -F: '{print $2}'|sort -u|awk -F20.. '{print $2}'|sort -u
+find . -name "*.py" | xargs egrep  -i -H '(.+)Copyright \(c\) 20.. (.+)' | awk -F: '{print $2}'| awk -F20.. '{print $2}'|sort -u
 ```
 
 List as of 2022-04-18 (in alphabetical order):
