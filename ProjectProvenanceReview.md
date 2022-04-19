@@ -30,7 +30,7 @@ A typical pygeoapi code header can be found in https://github.com/geopython/pyge
 |:white_check_mark: :heavy_check_mark:|[./pygeoapi/l10n.py](https://github.com/geopython/pygeoapi/blob/master/./pygeoapi/l10n.py)||
 |:white_check_mark: :heavy_check_mark:|[./pygeoapi/config.py](https://github.com/geopython/pygeoapi/blob/master/./pygeoapi/config.py)||
 |:white_check_mark: :heavy_check_mark:|[./pygeoapi/log.py](https://github.com/geopython/pygeoapi/blob/master/./pygeoapi/log.py)||
-|:white_check_mark: :heavy_check_mark:|[./pygeoapi/util.py](https://github.com/geopython/pygeoapi/blob/master/./pygeoapi/util.py)||
+|:white_check_mark: :heavy_exclamation_mark:|[./pygeoapi/util.py](https://github.com/geopython/pygeoapi/blob/master/./pygeoapi/util.py)|Contains magazine code (https://stackoverflow.com/a/55301129)|
 |:white_check_mark: :heavy_check_mark:|[./pygeoapi/openapi.py](https://github.com/geopython/pygeoapi/blob/master/./pygeoapi/openapi.py)||
 |:white_check_mark: :heavy_check_mark:|[./pygeoapi/provider/csv_.py](https://github.com/geopython/pygeoapi/blob/master/./pygeoapi/provider/csv_.py)||
 |:white_check_mark: :heavy_check_mark:|[./pygeoapi/provider/tile.py](https://github.com/geopython/pygeoapi/blob/master/./pygeoapi/provider/tile.py)||
