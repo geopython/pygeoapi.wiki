@@ -118,8 +118,11 @@ This is the data we distribute, we want to ensure we have obtained
 permission.  The priority is the data bundled with our application.
 
 - Data is at https://github.com/geopython/pygeoapi/tree/master/tests/data
+- Data sources are documented at https://github.com/geopython/pygeoapi/tree/master/tests/data/README.md
 - Data is scoped to regression testing
 - Data is not bundled or distributed with the application
+
+TODO: some files are not in the README.md
 
 # Copyright Holders
 
