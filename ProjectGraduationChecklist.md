@@ -140,7 +140,7 @@ The System Administration Committee is available to help with infrastructure and
  - [x] A http://projectname.osgeo.org domain name: **Not requested: the osgeo.org website should link to <https://pygeoapi.io>**
 
 - A project may optionally request SAC help to make use 
- - [x] OSGeo issue tracker: **Not requested: pygeoapi issues are managed on [GitHub](https://github.com/geopython/pygeoapi /issues)**
+ - [x] OSGeo issue tracker: **Not requested: pygeoapi issues are managed on [GitHub](https://github.com/geopython/pygeoapi/issues)**
  - [x] OSGeo mailing list: [exists already](https://lists.osgeo.org/mailman/listinfo/pygeoapi)
  - [x] OSGeo svn: **Not requested: pygeoapi source code is managed on [GitHub](https://github.com/geopython/pygeoapi)**
  - [x] http://downloads.osgeo.org: **Not requested: pygeoapi releases are made available on [GitHub](https://github.com/geopython/pygeoapi/releases)**
