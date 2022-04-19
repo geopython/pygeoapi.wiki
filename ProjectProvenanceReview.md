@@ -117,9 +117,31 @@ Documentation is expected to be under a license such as Creative Commons by Attr
 This is the data we distribute, we want to ensure we have obtained
 permission.  The priority is the data bundled with our application.
 
+- Data is at https://github.com/geopython/pygeoapi/tree/master/tests/data
+- Data is scoped to regression testing
+- Data is not bundled or distributed with the application
+
 # Copyright Holders
 
 This is a list compiled through the Provenance Review, of all copyright holders listed in the source files.
 This list is of essentially everyone who would need to agree to relicense the project.
 
-TODO
+Copyright holder review is done as an automated process:
+
+```bash
+find . -name "*.py" | xargs egrep  -i -H '(.+)Copyright \(c\) 20.. (.+)'|awk -F: '{print $2}'|sort -u|awk -F20.. '{print $2}'|sort -u
+```
+
+List as of 2022-04-18 (in alphabetical order):
+
+- 52°North Spatial Information Research GmbH
+- Benjamin Webb
+- Francesco Bartoli
+- GeoCat BV
+- Gregory Petrochenkov
+- Jorge Samuel Mendes de Jesus
+- Just van den Broecke
+- Matthew Perry
+- Timo Tuunanen
+- Tom Kralidis
+- Yves Choquette
