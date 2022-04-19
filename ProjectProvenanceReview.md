@@ -100,7 +100,7 @@ A typical pygeoapi code header can be found in https://github.com/geopython/pyge
 |:white_check_mark: :heavy_check_mark:|[./tests/load_mongo_data.py](https://github.com/geopython/pygeoapi/blob/master/./tests/load_mongo_data.py)||
 |:white_check_mark: :heavy_check_mark:|[./tests/test_rasterio_provider.py](https://github.com/geopython/pygeoapi/blob/master/./tests/test_rasterio_provider.py)||
 |:white_check_mark: :heavy_check_mark:|[./tests/test_sensorthings_provider.py](https://github.com/geopython/pygeoapi/blob/master/./tests/test_sensorthings_provider.py)||
-|:white_check_mark: :heavy_check_mark:|[./aws-lambda/container/wsgi.py](https://github.com/geopython/pygeoapi/blob/master/./aws-lambda/container/wsgi.py)||
+|:white_check_mark: :bangbang:|[./aws-lambda/container/wsgi.py](https://github.com/geopython/pygeoapi/blob/master/./aws-lambda/container/wsgi.py)||
 |:white_check_mark: :heavy_check_mark:|[./docs/source/conf.py](https://github.com/geopython/pygeoapi/blob/master/./docs/source/conf.py)||
 |:white_check_mark: :heavy_check_mark:|[./setup.py](https://github.com/geopython/pygeoapi/blob/master/./setup.py)||
 
