@@ -4,17 +4,17 @@ Version: 1.2
 
 ## Purpose
 
-The project representative and mentor (TODO: TBD) will use this template to inform the IncCom of pygeoapi project status on a periodic basis. The state of the pygeoapi project, as reported using this template, will be the initial indication that pygeoapi is reaching graduation.
+The project representative and mentor will use this template to inform the IncCom of pygeoapi project status on a periodic basis. The state of the pygeoapi project, as reported using this template, will be the initial indication that pygeoapi is reaching graduation.
 
 ## General
 
 - Has the project been approved for incubation by the OSGeo board?
 
-    Not yet
+    Yes
 
 - Has an Incubation Mentor been assigned to the project?
 
-    Not yet
+    Yes (Mike Smith - @msmitherdc)
 
 ## Infrastructure Transition
 
@@ -22,7 +22,7 @@ The project representative and mentor (TODO: TBD) will use this template to info
 
 - Has the projectname.osgeo.org domain been populated with the projects web presence?
 
-    Yes: https://www.osgeo.org/projects/pygeoapi.  A direct link to https://pygeoapi.io is also used from the main OSGeo.org home page, via the "Projects -> Community Projects" menu.
+    Yes: https://www.osgeo.org/projects/pygeoapi.  A direct link to https://pygeoapi.io is also used from the main osgeo.org home page, via the "Projects -> Community Projects" menu.
 
 - Is the OSGeo bug tracker being used for the project?
 
@@ -37,6 +37,7 @@ The project representative and mentor (TODO: TBD) will use this template to info
     No, pygeoapi uses Git/GitHub (https://github.com/geopython/pygeoapi) for source code management, wiki and issues.
 
 Are binary and source downloads available from http://download.osgeo.org ?
+
     No, pygeoapi releases are made available on the [Python Package Index (PyPI)](https://pypi.org/project/pygeoapi/) and [GitHub releases](https://github.com/geopython/pygeoapi/releases)
 
 
@@ -47,6 +48,7 @@ Are binary and source downloads available from http://download.osgeo.org ?
     Yes.  The Gitter channel is very active.  There are also a number of discussions as part of issue tracking and pull requests.
 
 - Are source and binary downloads for the package available?
+
     Yes. Source is available at http://pygeoapi.io/download. pygeoapi is available on the OSGeo-Live project (http://live.osgeo.org/en/overview/pygeoapi_overview.html), and packages exist for PyPI, Docker, Conda, UbuntuGIS, and FreeBSD.
 
 - Has a Project Steering Committee been formed, and given control of the project?
@@ -60,9 +62,9 @@ Are binary and source downloads available from http://download.osgeo.org ?
 - How many active developers are there? Are they from multiple organizations?
 
     - Number of active developers: 5 (more or less, over time)
-    - Organizations: National Technical University of Athens, GeoBeyond, ISRIC, Just Objects, Meteorological Service of Canada, volunteer contributors
+    - Organizations: National Technical University of Athens, GeoBeyond, ISRIC, Just Objects, Meteorological Service of Canada, United States Geological Survey, volunteer contributors
 
-    Over time, months there have been nmerous contributors to the project (both core committers and via contributions/pull requests
+    Over time, months there have been numerous contributors to the project (both core committers and via contributions/pull requests
     - OpenHub: https://www.openhub.net/p/pygeoapi/contributors/summary)
     - GitHub contributors: https://github.com/geopython/pygeoapi/graphs/contributors
 
@@ -81,7 +83,7 @@ Code Copyright Review
 
 - Has a Code Provenance Review document been prepared for the project?
 
-    Not yet
+    Yes
 
 - Have issues raised in the provenance review been adequately addressed?
 
