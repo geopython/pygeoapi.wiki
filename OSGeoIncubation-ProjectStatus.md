@@ -36,9 +36,9 @@ The project representative and mentor will use this template to inform the IncCo
 
     No, pygeoapi uses Git/GitHub (https://github.com/geopython/pygeoapi) for source code management, wiki and issues.
 
-Are binary and source downloads available from http://download.osgeo.org ?
+- Are binary and source downloads available from http://download.osgeo.org?
 
-    No, pygeoapi releases are made available on the [Python Package Index (PyPI)](https://pypi.org/project/pygeoapi/) and [GitHub releases](https://github.com/geopython/pygeoapi/releases)
+    No, pygeoapi releases are made available on the [Python Package Index (PyPI)](https://pypi.org/project/pygeoapi) and [GitHub releases](https://github.com/geopython/pygeoapi/releases)
 
 
 ## Community Functioning
