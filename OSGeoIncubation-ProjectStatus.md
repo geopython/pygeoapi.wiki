@@ -30,13 +30,13 @@ The project representative and mentor will use this template to inform the IncCo
 
 - Is the OSGeo mailing list manager (https://lists.osgeo.org) being used for the project?
 
-    Yes (http://lists.osgeo.org/mailman/listinfo/pygeoapi).  There are currently 30 registered members.  The current primary communication vehicle is [Gitter](https://gitter.im/geopython/pygeoapi) (we also have GitHub discussions and matrix to Slack/IRC).
+    Yes (https://lists.osgeo.org/mailman/listinfo/pygeoapi).  There are currently 30 registered members.  The current primary communication vehicle is [Gitter](https://gitter.im/geopython/pygeoapi) (we also have GitHub discussions and matrix to Slack/IRC).
 
 - Is the OSGeo SVN being used for the project?
 
     No, pygeoapi uses Git/GitHub (https://github.com/geopython/pygeoapi) for source code management, wiki and issues.
 
-- Are binary and source downloads available from http://download.osgeo.org?
+- Are binary and source downloads available from https://download.osgeo.org?
 
     No, pygeoapi releases are made available on the [Python Package Index (PyPI)](https://pypi.org/project/pygeoapi) and [GitHub releases](https://github.com/geopython/pygeoapi/releases)
 
@@ -49,7 +49,7 @@ The project representative and mentor will use this template to inform the IncCo
 
 - Are source and binary downloads for the package available?
 
-    Yes. Source is available at http://pygeoapi.io/download. pygeoapi is available on the OSGeo-Live project (http://live.osgeo.org/en/overview/pygeoapi_overview.html), and packages exist for PyPI, Docker, Conda, UbuntuGIS, and FreeBSD.
+    Yes. Source is available at https://pygeoapi.io/download. pygeoapi is available on the OSGeo-Live project (https://live.osgeo.org/en/overview/pygeoapi_overview.html), and packages exist for PyPI, Docker, Conda, UbuntuGIS, and FreeBSD.
 
 - Has a Project Steering Committee been formed, and given control of the project?
 
