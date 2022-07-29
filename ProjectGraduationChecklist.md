@@ -59,9 +59,9 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 
 - [x] All project source code is available under an Open Source license
 - [x] Project documentation is available under an open license (e.g. Creative Commons)
-- [ ] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice (As per a Provenance Review).  TODO
-- [ ] The project maintains a list of all copyright holders identified in the Provenance Review Document.  TODO
-- [ ]  All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived.  TODO
+- [x] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice (As per a Provenance Review) (done: https://github.com/geopython/pygeoapi/wiki/ProjectProvenanceReview)
+- [x] The project maintains a list of all copyright holders identified in the Provenance Review Document (done: https://github.com/geopython/pygeoapi/wiki/ProjectProvenanceReview#copyright-holders)
+- [x]  All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived (in progress: https://github.com/geopython/pygeoapi/issues/928)
 
 ## Processes
 
@@ -143,4 +143,4 @@ The System Administration Committee is available to help with infrastructure and
  - [x] OSGeo issue tracker: **Not requested: pygeoapi issues are managed on [GitHub](https://github.com/geopython/pygeoapi/issues)**
  - [x] OSGeo mailing list: [exists already](https://lists.osgeo.org/mailman/listinfo/pygeoapi)
  - [x] OSGeo svn: **Not requested: pygeoapi source code is managed on [GitHub](https://github.com/geopython/pygeoapi)**
- - [x] http://downloads.osgeo.org: **Not requested: pygeoapi releases are made available on [GitHub](https://github.com/geopython/pygeoapi/releases)**
+ - [x] https://downloads.osgeo.org: **Not requested: pygeoapi releases are made available on [GitHub](https://github.com/geopython/pygeoapi/releases)**
