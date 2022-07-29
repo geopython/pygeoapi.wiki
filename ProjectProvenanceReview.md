@@ -135,7 +135,7 @@ Copyright holder review is done as an automated process:
 find . -name "*.py" | xargs egrep  -i -H '(.+)Copyright \(c\) 20.. (.+)' | awk -F: '{print $2}'| awk -F20.. '{print $2}'|sort -u
 ```
 
-List as of 2022-04-18 (in alphabetical order):
+List as of 2022-07-28 (in alphabetical order):
 
 - 52°North Spatial Information Research GmbH
 - Benjamin Webb
