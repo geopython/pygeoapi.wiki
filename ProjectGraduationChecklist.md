@@ -104,8 +104,8 @@ The OSGeo Foundation is made up of a number of committees, projects and local ch
 ## Board
 The OSGeo Board holds ultimate responsibility for all OSGeo activities. The Board requests:
 
-- [ ] A project provide a Project Officer as primary contact 
- - select a project officer: TBD
+- [x] A project provide a Project Officer as primary contact 
+ - select a project officer: Tom Kralidis ([PSC vote](https://lists.osgeo.org/pipermail/pygeoapi/2022-August/000259.html))
  - The Project Officer should be listed at Officers and Board of Directors and Contacts
  - This person is established when the incubation committee recommends the project for graduation
  - Your community can change the project officer as needed
