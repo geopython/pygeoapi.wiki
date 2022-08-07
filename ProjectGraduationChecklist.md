@@ -4,7 +4,7 @@ Based on the [OSGeo Project Graduation Checklist version 2.0](https://www.osgeo.
 
 # Overview
 
-This checklist is based on the pygeoapi master branch at https://github.com/geopython/pygeoapi/tree/master)).
+This checklist is based on the pygeoapi master branch at https://github.com/geopython/pygeoapi/tree/master).
 
 # Incubation Checklist
 
@@ -27,13 +27,13 @@ The project has demonstrated that it has an open, active and healthy user and de
 - [x] Active and healthy community:
  - [x] The project should have a community of developers and users who actively collaborate and support each other in a healthy way. Eg. collaboration on project activities such as testing, release and feature development.
    - Release processes and guidelines are open and documented at https://github.com/geopython/pygeoapi/wiki/ReleaseManagement
-   - Bugs and features on GitHub at https://github.com/geopython/pygeoapi /issues
+   - Bugs and features on GitHub at https://github.com/geopython/pygeoapi/issues
    - Discussion in mailing lists and Gitter
    - https://pygeoapi.io/community provides an entry point for community engagement
- - [x] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organisations. Eg. The project is resilient enough to sustain loss of a developer or supporting organisation, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
+ - [x] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organizations. Eg. The project is resilient enough to sustain loss of a developer or supporting organisation, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
    - The project has 9 core developers from 9 organizations (National Technical University of Athens, GeoBeyond, ISRIC, Just Objects, Meteorological Service of Canada, United States Geological Survey).  The pygeoapi project is designed with a core/extension/plugin pattern and thus allows for independent downstream development.  There are numerous organizations developing and maintaining pygeoapi plugins independent of the core codebase
    - Various statistics (including number of contributors) for the project can be found at https://www.openhub.net/p/pygeoapi
-   - Professional support options are being worked on in https://github.com/geopython/pygeoapi/issues/791
+   - Professional support options are ~being worked on in https://github.com/geopython/pygeoapi/issues/791~ available at https://pygeoapi.io/community/service-providers
    - Decisions are made openly via mailing lists/Gitter
    - PSC meetings are documented on Gitter
    - The project powers OGC API implementation of numerous high profile activities:
