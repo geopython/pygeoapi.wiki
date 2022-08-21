@@ -1,10 +1,14 @@
 
-Progress is tracked/managed at https://github.com/geopython/pygeoapi/issues/790
+Timeline:
+- [2019-07-12](https://www.osgeo.org/foundation-news/osgeo-welcomes-pygeoapi/): Enters OSGeo Community project program
+- [2021-11-03](https://lists.osgeo.org/pipermail/incubator/2021-November/004446.html): enters OSGeo incubation
+- YYYY-MM-DD: graduates as OSGeo project
 
 - [Project Status](OSGeoIncubation-ProjectStatus)
 - [Project Provenance Review](ProjectProvenanceReview)
 - [Project Graduation Checklist](ProjectGraduationChecklist)
 - [Issues tagged for OSGeo incubation](https://github.com/geopython/pygeoapi/issues?q=is%3Aopen+is%3Aissue+label%3A%22OSGeo+incubation%22) (label=OSGeo incubation)
+  - Overall progress tracked/managed at https://github.com/geopython/pygeoapi/issues/790
 - Graduation
   - [Motion](https://lists.osgeo.org/pipermail/incubator/2022-August/004520.html) -  [passed](https://lists.osgeo.org/pipermail/incubator/2022-August/004535.html)
   - Board approval
