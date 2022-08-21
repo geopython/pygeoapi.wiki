@@ -1,9 +1,10 @@
 
-Timeline:
+## Timeline
 - [2019-07-12](https://www.osgeo.org/foundation-news/osgeo-welcomes-pygeoapi/): Enters OSGeo Community project program
 - [2021-11-03](https://lists.osgeo.org/pipermail/incubator/2021-November/004446.html): enters OSGeo incubation
 - YYYY-MM-DD: graduates as OSGeo project
 
+## Resources
 - [Project Status](OSGeoIncubation-ProjectStatus)
 - [Project Provenance Review](ProjectProvenanceReview)
 - [Project Graduation Checklist](ProjectGraduationChecklist)
