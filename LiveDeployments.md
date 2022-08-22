@@ -7,4 +7,4 @@
 |GeoE3|https://geoe3.eu
 |British Geological Survey|https://ogcapi.bgs.ac.uk
 |WMO WIS 2.0 in a box|https://docs.wis2box.wis.wmo.int
-|River Runner|https://merit.internetofwater.app
+|River Runner|https://merit.internetofwater.app/?f=html
