@@ -1,3 +1,4 @@
+## 21 August 2022: pygeoapi became an OSGeo project. The pages below are for reference. Big thanks to [@msmitherdc](https://github.com/msmitherdc) for mentoring the project through incubation!
 
 ## Timeline
 - [2019-07-12](https://www.osgeo.org/foundation-news/osgeo-welcomes-pygeoapi/): Enters OSGeo Community project program
