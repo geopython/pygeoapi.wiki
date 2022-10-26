@@ -8,4 +8,6 @@
 |British Geological Survey|https://ogcapi.bgs.ac.uk
 |WMO WIS 2.0 in a box|https://docs.wis2box.wis.wmo.int
 |River Runner|https://merit.internetofwater.app/?f=html
-||https://reference.geoconnex.us/
+|GEOCONNEX.US|https://reference.geoconnex.us/
+|USGS NHGF/NLDI|https://labs.waterdata.usgs.gov/api/nldi/pygeoapi
+|NGDI-20-60 OGC API Testbed Platform|https://ogc.heig-vd.ch/pygeoapi
