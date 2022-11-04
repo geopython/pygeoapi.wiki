@@ -10,3 +10,4 @@
 |River Runner|https://merit.internetofwater.app/?f=html
 |USGS NHGF/NLDI|https://labs.waterdata.usgs.gov/api/nldi/pygeoapi
 |NGDI-20-60 OGC API Testbed Platform|https://ogc.heig-vd.ch/pygeoapi
+|WMO World Ozone and Ultraviolet Radiation Data Centre ([WOUDC](https://beta.woudc.org)) (beta)|https://betageo.woudc.org/oapi
