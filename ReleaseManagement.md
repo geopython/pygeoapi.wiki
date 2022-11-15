@@ -61,7 +61,7 @@ Create Docker Image on DockerHub for release/tag (you'll need permission for tha
 #### Step 5
 
 Upgrade `stable` version of `pygeoapi` on [demo.pygeoapi.io/stable](https://demo.pygeoapi.io/stable). Not automated yet!
-Requires changes within the [demo.pygeoapi.io GH repo](https://github.com/geopython/demo.pygeoapi.io) and the demo server:
+Requires changes within the [demo.pygeoapi.io GitHub repo](https://github.com/geopython/demo.pygeoapi.io) and the demo server:
 
 * edit/commit/push [docker-compose file](https://github.com/geopython/demo.pygeoapi.io/blob/master/services/pygeoapi_stable/docker-compose.yml): set new version tag `x.y.z` of `image: geopython/pygeoapi: x.y.z`
 * edit/commit/push the [stable configuration](https://github.com/geopython/demo.pygeoapi.io/blob/master/services/pygeoapi_stable/local.config.yml): set new version in `metadata.identification.title`
@@ -145,20 +145,6 @@ Create a release on GitHub.
   - patch/bugfix releases:  `pygeoapi x.y.z has been released.  This release is a maintenance/bugfix release.`
 
 ### Step 10
-
-Refresh Zenodo/DOI
-
-- Go to https://zenodo.org/account/settings/
-- Click "Sync now"
-- See newly minted DOI based on new pygeoapi version
-- update pygeoapi README
-  - click on "Get the DOI badge!"
-  - copy the Markdown
-  - update `README.md`
-  - `git commit -m 'update DOI' README.md && git push origin master`
-
-
-### Step 11
 
 Update version in master back to dev (x.y.dev0)
 
