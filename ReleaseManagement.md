@@ -128,6 +128,7 @@ https://pygeoapi.io
 ```
 
 - Tweet release from the [pygeoapi Twitter account](https://twitter.com/pygeoapi) with link to announcement from [mailing list](https://lists.osgeo.org/mailman/listinfo/pygeoapi)
+- Send notification from Mastodon (@tomkralidis@noc.social for now)
 
 - Update the [OSGeo project page](https://www.osgeo.org/projects/pygeoapi/) if features have been updated (i.e. new standard support, etc.) x
 
