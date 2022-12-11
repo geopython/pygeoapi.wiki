@@ -25,3 +25,4 @@ Description: pygeoapi is an OGC Reference Implementation supporting numerous [OG
 - Antonio Cerciello (Geobeyond Srl antonio.cerciello@gmail.com)
 - Angelos Tzotsos (Open Source Geospatial Foundation tzotsos@osgeo.org)
 - Joana Simoes (Open Geospatial Consortium jsimoes@ogc.org)
+- Krishna Lodha (me@krishnaglodha.com)
