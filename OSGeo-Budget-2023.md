@@ -11,7 +11,7 @@ January 2023: as an OSGeo Project, pygeoapi requests 3000 for 2023, to cover:
 
 # Allocation
 
-January 2023: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2022#Community_Projects) of TBD
+January 2023: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2023#OSGeo_Projects) of TBD
 
 # Actual
 None
