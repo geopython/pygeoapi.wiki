@@ -14,6 +14,6 @@ January 2022: as an OSGeo Incubating Project, pygeoapi requests 650 for 2022, to
 January 2022: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2022#Community_Projects) of TBD
 
 # Actual
-TBD
+None
 
-- **TOTAL: TBD/TBD**
+- **TOTAL: 0/650**
