@@ -4,9 +4,9 @@ All amounts are in USD
 
 # Request
 
-January 2023: as an OSGeo Project, pygeoapi requests 3000 for 2023, to cover:
+January 2023: as an OSGeo Project, pygeoapi requests 4000 for 2023, to cover:
 
-- pygeoapi code sprint: 2900
+- participation to code sprint(s): 3900
 - demo hosting: 100
 
 # Allocation
