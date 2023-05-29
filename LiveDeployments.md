@@ -12,3 +12,5 @@
 |NGDI-20-60 OGC API Testbed Platform|https://ogc.heig-vd.ch/pygeoapi
 |WMO World Ozone and Ultraviolet Radiation Data Centre ([WOUDC](https://beta.woudc.org)) (beta)|https://betageo.woudc.org/oapi
 |ISPRA Italian Institute for Environmental Protection and Research | https://reporting.nnb.isprambiente.it/geoapi
+|National Cartographic System of Spain|https://api-features.idee.es
+|National Geographic Institute of Spain|https://api-features.ign.es
