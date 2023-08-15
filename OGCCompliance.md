@@ -11,17 +11,22 @@ https://github.com/opengeospatial/cite/wiki
 
 https://demo.pygeoapi.io
 
-- demo runs with specific test data on an Elasticsearch instance against master
+- demo runs with specific test data on an Elasticsearch instance against master and built-in processes
 
 ## OGC API - Features
 
 ### Test data
 - ogcapi-features: https://github.com/geopython/pygeoapi/tree/master/tests/cite/ogcapi-features
 
-### How to run your own CITE tests
+## OGC API - Processes
+
+### Test process
+- https://github.com/geopython/pygeoapi/blob/master/pygeoapi/process/echo.py
+
+## How to run your own CITE tests
 - follow the instructions in https://github.com/geopython/pygeoapi/blob/master/tests/cite/ogcapi-features/README.md
 
-### Running against CITE public services
+## Running against CITE public services
 
 - go to https://cite.opengeospatial.org/teamengine/
 - Click "Start Testing"
