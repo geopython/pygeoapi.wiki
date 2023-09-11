@@ -15,4 +15,4 @@
 |National Cartographic System of Spain|https://api-features.idee.es
 |National Geographic Institute of Spain|https://api-features.ign.es
 |National Cartographic System of Spain|https://api-processes.idee.es
-|DSM/DTM Norway|https://ogcapitest.kartverket.no/geoe3/dem
+|Norwegian Mapping Authority - DSM/DTM Coverages|https://ogcapitest.kartverket.no/geoe3/dem
