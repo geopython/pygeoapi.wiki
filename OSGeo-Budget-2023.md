@@ -16,4 +16,4 @@ January 2023: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo
 # Actual
 None
 
-- **TOTAL: TBD/TBD**
+- **TOTAL: 0/4000**
