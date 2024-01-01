@@ -15,6 +15,6 @@ January 2023: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo
 
 # Actual
 - demo hosting: 100 (https://lists.osgeo.org/pipermail/pygeoapi/2024-January/000316.html)
-- participation to code sprint(s): 1172 (https://lists.osgeo.org/pipermail/pygeoapi/2024-January/000319.html)
+- participation to code sprint(s): 1168+497= 1665 (https://lists.osgeo.org/pipermail/pygeoapi/2024-January/000319.html)
 
-**TOTAL: 1272/4000**
+**TOTAL: 1765/4000**
