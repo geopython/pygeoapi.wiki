@@ -23,7 +23,7 @@ Meeting notes:
 
 ### Sprints
 
-- [2024-02-29 to 2024-03-01](Sprint-2024-02-29-to-2024-03-01)
+- [2024-02-29 to 2024-03-01](Code-Sprint-2024-02-29-to-2024-03-01)
 
 ### GSoC 2020 meetings
 
