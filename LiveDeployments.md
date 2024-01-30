@@ -1,7 +1,7 @@
 |Name                                  | URL                                                                                                    
 |--------------------------------------|--------------------------------------------------------------------------------------------------------
 |Meteorological Service of Canada Geospatial Web Services|https://api.weather.gc.ca|
-|Internet of Water|https://geoconnex.us
+|Internet of Water|https://reference.geoconnex.us
 |eMOTIONAL Cities|https://emotional.byteroad.net
 |US Geoplatform.gov|https://geoapi.geoplatform.gov
 |GeoE3|https://geoe3.eu
