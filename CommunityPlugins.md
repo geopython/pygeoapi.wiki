@@ -1,0 +1,11 @@
+The following plugins provide useful examples of pygeoapi plugins implemented by downstream applications.
+
+|Plugin(s)                                  | Organization/Project|URL                                                                                                    
+|-----------------------------------|---|--------------------------------------------------------------------------------------------------------
+[msc-pygeoapi](https://github.com/ECCC-MSC/msc-pygeoapi)|Meteorological Service of Canada|processes for weather/climate/water data workflows
+[pygeoapi-kubernetes-papermill](https://github.com/eurodatacube/pygeoapi-kubernetes-papermill)|Euro Data Cube|processes for executing Jupyter notebooks via Kubernetes
+[local-outlier-factor-plugin](https://github.com/manaakiwhenua/local-outlier-factor-plugin)|Manaaki Whenua – Landcare Research|processes for local outlier detection
+[ogc-edc](https://github.com/eurodatacube/ogc-edc/tree/oapi/edc_ogc/pygeoapi)|Euro Data Cube|coverage provider atop the EDC API
+[nldi_xstool](https://code.usgs.gov/wma/nhgf/toolsteam/nldi-xstool)|United States Geological Survey|Water data processing
+[pygeometa-plugin](https://geopython.github.io/pygeometa/pygeoapi-plug)|pygeometa project|pygeometa as a service
+[cgs-plugins](https://github.com/cgs-earth/pygeoapi-plugins)|Center for Geospatial Solutions|feature and processes plugins
