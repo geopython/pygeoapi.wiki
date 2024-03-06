@@ -11,7 +11,7 @@ January 2024: as an OSGeo Project, pygeoapi requests 4000 for 2024, to cover:
 
 # Allocation
 
-January 2024: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2024#OSGeo_Projects) of 2500
+February 2024: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2024#OSGeo_Projects) of 2500
 
 # Actual
 None
