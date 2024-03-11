@@ -32,12 +32,20 @@ git tag -a x.y.z -m 'tagging x.y.z'
 git push --tags
 ```
 
+If a stable branch is required:
+```bash
+git checkout -b x.y
+# pin requirements in requirements.txt as per RFC2
+git push x.y
+```
+
 If releasing from a branch:
 ```bash
 git checkout x.y
 git tag -a x.y.z -m 'tagging x.y.z'
 git push --tags
 ```
+
 
 Release to PyPI:
 
