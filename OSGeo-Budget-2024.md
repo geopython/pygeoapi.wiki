@@ -14,6 +14,6 @@ January 2024: as an OSGeo Project, pygeoapi requests 4000 for 2024, to cover:
 February 2024: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2024#OSGeo_Projects) of 2500
 
 # Actual
-None
+- FOSS4G Europe participation (workshop and presentation): 1669+TBD (https://lists.osgeo.org/pipermail/pygeoapi/2024-March/000366.html)
 
-- **TOTAL: TBD/TBD**
+- **TOTAL: TBD/2500**
