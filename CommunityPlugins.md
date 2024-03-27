@@ -8,4 +8,4 @@ The following plugins provide useful examples of pygeoapi plugins implemented by
 [ogc-edc](https://github.com/eurodatacube/ogc-edc/tree/oapi/edc_ogc/pygeoapi)|Euro Data Cube|coverage provider atop the EDC API
 [nldi_xstool](https://code.usgs.gov/wma/nhgf/toolsteam/nldi-xstool)|United States Geological Survey|Water data processing
 [pygeometa-plugin](https://geopython.github.io/pygeometa/pygeoapi-plug)|pygeometa project|pygeometa as a service
-[cgs-plugins](https://github.com/cgs-earth/pygeoapi-plugins)|Center for Geospatial Solutions|feature and processes plugins
+[cgs-plugins](https://pypi.org/project/pygeoapi-plugins/)|Center for Geospatial Solutions|pygeoapi feature and processes plugins
