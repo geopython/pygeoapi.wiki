@@ -5,7 +5,7 @@ pygeoapi Program Steering Committee (PSC): [link](https://pygeoapi.io/community/
 Meeting notes:
  
 > Note: list order is date descending
-- [2024-05-10](Meetings-2024-05-10)
+- [2024-06-13](Meetings-2024-06-13)
 - [2024-04-05](Meetings-2024-04-05)
 - [2024-02-29 to 2024-03-01](Code-Sprint-2024-02-29-to-2024-03-01) (code sprint)
 - [2023-10-27](Meetings-2023-10-27)
