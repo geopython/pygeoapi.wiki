@@ -1,7 +1,7 @@
 Welcome to the pygeoapi wiki!
 
 * [Live Deployments](LiveDeployments)
-* [Community Plugins](CommunityPlugins)
+* [Community Plugins and Themes](CommunityPluginsThemes)
 * [Meetings](Meetings)
 * [Budget](Budget)
 * [Sponsorship](Sponsorship)
