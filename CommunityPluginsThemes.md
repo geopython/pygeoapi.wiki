@@ -1,4 +1,6 @@
-The following plugins provide useful examples of pygeoapi plugins implemented by downstream applications.
+This page provides useful examples of pygeoapi plugins and themes implemented by downstream applications.
+
+# Plugins
 
 |Plugin(s)                                  | Organization/Project|URL                                                                                                    
 |-----------------------------------|---|--------------------------------------------------------------------------------------------------------
@@ -9,3 +11,7 @@ The following plugins provide useful examples of pygeoapi plugins implemented by
 [nldi_xstool](https://code.usgs.gov/wma/nhgf/toolsteam/nldi-xstool)|United States Geological Survey|Water data processing
 [pygeometa-plugin](https://geopython.github.io/pygeometa/pygeoapi-plug)|pygeometa project|pygeometa as a service
 [cgs-plugins](https://pypi.org/project/pygeoapi-plugins/)|Center for Geospatial Solutions|pygeoapi feature and processes plugins
+# Themes
+|Theme                                  | Organization/Project|Description                                                                                                    
+|-----------------------------------|---|--------------------------------------------------------------------------------------------------------
+[pygeoapi-skin-dashboard](https://github.com/GeoCat/pygeoapi-skin-dashboard)|GeoCat bv|skin for pygeoapi based on a typical dashboard interface
