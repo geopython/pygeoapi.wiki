@@ -19,3 +19,4 @@
 |Municipality of Rome Capital - Atlas of properties|https://geoportale.comune.roma.it/geoapi/, https://geoportale.comune.roma.it/mpic/#/viewer/openlayers/atlante (MapStore plugin)
 |Municipality of Rome Capital - Collections for National Interoperability Platform PDND|https://geoportale-preprod.comune.roma.it/pdnd/
 |Municipality of Rome Capital - Protected collections for National Interoperability Platform PDND|https://geoportale-preprod.comune.roma.it/protected-pdnd/
+|Geoscience Australia Linked Data Register|https://linkeddata.pid.geoscience.gov.au
