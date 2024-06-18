@@ -15,3 +15,4 @@ This page provides useful examples of pygeoapi plugins and themes implemented by
 |Theme                                  | Organization/Project|Description                                                                                                    
 |-----------------------------------|---|--------------------------------------------------------------------------------------------------------
 [pygeoapi-skin-dashboard](https://github.com/GeoCat/pygeoapi-skin-dashboard)|GeoCat bv|skin for pygeoapi based on a typical dashboard interface
+[pygeoapi-geoca-theme](https://github.com/Canadian-Geospatial-Platform/pygeoapi-geoca-theme)|Natural Resources Canada|geo.ca theme based on the Canada.ca Web Experience Toolkit (WET) 
