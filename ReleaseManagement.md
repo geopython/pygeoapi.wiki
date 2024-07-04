@@ -165,7 +165,9 @@ Subject: pygoeapi x.y.z released
 
 Body:
 
-The pygeoapi team announces the release of pygeoapi x.y.z.  Please see the release announcement at https://github.com/geopython/pygeoapi/releases/tag/x.y.z for more information.
+The pygeoapi team announces the release of pygeoapi x.y.z.
+
+Please see the release announcement at https://github.com/geopython/pygeoapi/releases/tag/x.y.z for more information.
 
 The pygeoapi team gives thanks for all contributions made for this release.
 
