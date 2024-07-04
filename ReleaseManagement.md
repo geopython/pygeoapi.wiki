@@ -104,32 +104,72 @@ Add the x.y.z documentation to readthedocs.org
   - click 'Active' and ensure visibility is set to 'Public'
   - click 'Submit'
 
-#### Step 8
+### Step 8
+
+Create a release on GitHub.
+
+- Go to https://github.com/geopython/pygeoapi/releases
+- Click 'Draft a new release'
+- Under 'Tag Version' add the relevant release tag (x.y.z)
+- Release title should be `pygeoapi x.y.z`
+- Release description should be per below:
+
+```
+The pygeoapi team announces the release of x.y.z.
+
+<high level description>
+
+## Download
+
+- source code: https://pygeoapi.io/download
+- PyPI: https://pypi.org/project/pygeoapi
+
+## At a glance
+- [xx Issues fixed](https://github.com/geopython/pygeoapi/issues?q=is%3Aissue+milestone%3Ax.y.x+is%3Aclosed)
+- [xx Pull Requests contributed](https://github.com/geopython/pygeoapi/pulls?q=is%3Apr+milestone%3Ax.y.z+is%3Aclosed)
+
+## API
+- TODO
+
+## Web/UI/HTML
+- TODO
+
+## Providers
+- TODO
+
+## Configuration
+- TDO
+
+## Documentation
+- TODO
+
+## Other
+- TODO
+
+## Thanks
+
+The pygeoapi team gives thanks for all contributions made for this release.
+
+As always, all contributions are always welcome.
+
+The pygeoapi team
+https://pygeoapi.io
+```
+
+#### Step 9
 
 - Update mailing list: 
 
 ```
-The pygeoapi team announces the release of pygeoapi x.y.z.
+Subject: pygoeapi x.y.z released
 
-<release highlights>
+Body:
 
-Source and binary downloads:
-----------------------------
+The pygeoapi team announces the release of pygeoapi x.y.z.  Please see the release announcement at https://github.com/geopython/pygeoapi/releases/tag/x.y.z for more information.
 
-The source code is available at:
+The pygeoapi team gives thanks for all contributions made for this release.
 
-https://pygeoapi.io/download
-
-PyPI packages are available at:
-
-https://pypi.org/project/pygeoapi
-
-Version x.y.x (YYYY-MM-DD)
---------------------------
-
-[Bulleted list of enhancements / bug fixes]
-
-All contributions are always welcome.
+As always, all contributions are always welcome.
 
 The pygeoapi team
 https://pygeoapi.io
@@ -139,19 +179,6 @@ https://pygeoapi.io
 - Toot notification from [pygeoapi Mastodon account](https://noc.social/@pygeoapi) with link to GitHub release
 
 - Update the [pygeoapi OSGeo project page](https://www.osgeo.org/projects/pygeoapi/) if features have been updated (i.e. new standard support, etc.)
-
-### Step 9
-
-Create a release on GitHub.
-
-- Go to https://github.com/geopython/pygeoapi/releases
-- Click 'Draft a new release'
-- Under 'Tag Version' add the relevant release tag (x.y.z)
-- Release title should be `pygeoapi x.y.z`
-- Release description should be:
-  - major or minor releases: `pygeoapi x.y.z has been released. See the [release announcement](URL) for more information.`
-    - `URL` should be a link to the announcement made on the pygeoapi mailing list
-  - patch/bugfix releases:  `pygeoapi x.y.z has been released.  This release is a maintenance/bugfix release.`
 
 ### Step 10
 
