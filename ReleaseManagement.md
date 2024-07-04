@@ -138,7 +138,7 @@ The pygeoapi team announces the release of x.y.z.
 - TODO
 
 ## Configuration
-- TDO
+- TODO
 
 ## Documentation
 - TODO
