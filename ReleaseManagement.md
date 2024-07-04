@@ -158,7 +158,7 @@ https://pygeoapi.io
 
 #### Step 9
 
-- Update mailing list: 
+- Email mailing list: 
 
 ```
 Subject: pygoeapi x.y.z released
@@ -175,12 +175,14 @@ The pygeoapi team
 https://pygeoapi.io
 ```
 
+### Step 10
+
 - Tweet release from the [pygeoapi Twitter account](https://twitter.com/pygeoapi) with link to GitHub release
 - Toot notification from [pygeoapi Mastodon account](https://noc.social/@pygeoapi) with link to GitHub release
 
 - Update the [pygeoapi OSGeo project page](https://www.osgeo.org/projects/pygeoapi/) if features have been updated (i.e. new standard support, etc.)
 
-### Step 10
+### Step 11
 
 Update version in master back to dev (x.y.dev0)
 
