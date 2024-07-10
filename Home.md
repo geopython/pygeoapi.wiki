@@ -15,3 +15,5 @@ Welcome to the pygeoapi wiki!
 * [Abstract Submissions](AbstractSubmission)
 
 * [Google Summer of Code 2020](Soc---Google-of-summer-code-(2020))
+
+* [Security considerations](SecurityConsiderations)
