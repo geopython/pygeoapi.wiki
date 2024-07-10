@@ -9,7 +9,7 @@ Welcome to the pygeoapi wiki!
 * [OGC Compliance](OGCCompliance)
 * [OSGeo Incubation](OSGeoIncubation)
 * [Design](Design)
-* [Technical Infrastructure](Technical-Infrastructure)
+* [Technical Infrastructure](TechnicalInfrastructure)
 * [Code development workflow](Code-development-workflow)
 * [Twitter account](TwitterAccount)
 * [Abstract Submissions](AbstractSubmission)
