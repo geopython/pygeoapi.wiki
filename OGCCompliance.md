@@ -20,16 +20,76 @@ The CITE instance runs with a specific setup in order to be tested against CITE,
 
 ## Running against CITE public services
 
+### OGC API - Features
+
 - go to https://cite.opengeospatial.org/teamengine/
 - Click "Start Testing"
 - You will be asked to login.  If you do not have a CITE username/password, you must register to continue                           
 - Click "Create a new session"      
 - Set the following:
   - Organization: OGC
-  - Standard: Choose the OGC API standard of interest
-- Click "Start a New Test Session"
-- Enter the URL of your pygeoapi demo landing page
-  - https://example.org/
+  - Standard: Choose "OGC API - Features - 1.0 [ x.y ]"
+- Click "Start a new test session"
+- Under the "Implementation under test" section, in "Location of the landing page", enter the URL of your pygeoapi landing page (e.g. https://example.org)
+- Keep all other options unchanged
+- Click "Start"
+
+### OGC API - Tiles
+
+- go to https://cite.opengeospatial.org/teamengine/
+- Click "Start Testing"
+- You will be asked to login.  If you do not have a CITE username/password, you must register to continue                           
+- Click "Create a new session"      
+- Set the following:
+  - Organization: OGC
+  - Standard: Choose "OGC API - Processes - 1.0 [ x.y ]"
+- Click "Start a new test session"
+- Under the "Implementation under test" section
+  - in "Tile Matrix Set Definition URI", enter `http://www.opengis.net/def/tilematrixset/OGC/1.0/WebMercatorQuad)`
+  - in "URL template", enter `https://example.org/collections/COLLECTION/tiles/WebMercatorQuad/{tileMatrix}/{tileRow}/{tileCol}?f=mvt`
+    - COLLECTION is the name of your collection with tiles support
+  - in "A valid tileMatrix numerical identifier", enter `0`
+  - in "The minimum tile row number (minTileRow) for the tile matrix", enter `0`
+  - in "The maximum tile row number (maxTileRow) for the tile matrix", enter `0`
+  - in "The minimum tile column number (minTileCol) for the tile matrix", enter `0`
+  - in "The maximum tile column number (maxTileCol) for the tile matrix", enter `0`
+  - in "Location of the Landing Page", enter the URL of your pygeoapi landing page (e.g. https://example.org)
+- Keep all other options unchanged 
+- Click "Start"
+
+### OGC API - Environmental Data Retrieval
+
+- go to https://cite.opengeospatial.org/teamengine/
+- Click "Start Testing"
+- You will be asked to login.  If you do not have a CITE username/password, you must register to continue                           
+- Click "Create a new session"      
+- Set the following:
+  - Organization: OGC
+  - Standard: Choose "OGC API - Environmental Data Retrieval - 1.0 [ x.y ]"
+- Click "Start a new test session"
+- Under the "Implementation under test" section
+  - in "Location of the landing page", enter the URL of your pygeoapi landing page (e.g. https://example.org)
+  - in "Location of OpenAPI definition document", enter the URL of your pygeoapi OpenAPI endpoint (e.g. https://example.org/openapi)
+- Keep all other options unchanged
+- Click "Start"
+
+### OGC API - Processes
+
+- go to https://cite.opengeospatial.org/teamengine/
+- Click "Start Testing"
+- You will be asked to login.  If you do not have a CITE username/password, you must register to continue                           
+- Click "Create a new session"      
+- Set the following:
+  - Organization: OGC
+  - Standard: Choose "OGC API - Processes - 1.0 [ x.y ]"
+- Click "Start a new test session"
+- Under the "Implementation under test" section
+  - in "Location of the landing page", enter the URL of your pygeoapi landing page (e.g. https://example.org)
+  - in "Identifier of echo process", enter the `hello-world` process
+- Keep all other options unchanged
+- Click "Start"
+
+At this point the OGC CITE tests will execute and results for the session will be returned.
 
 ## How to run your own CITE tests
 - follow the instructions in https://github.com/geopython/pygeoapi/blob/master/tests/cite/README.md
