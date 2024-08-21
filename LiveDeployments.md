@@ -16,6 +16,7 @@
 |National Geographic Institute of Spain|https://api-features.ign.es
 |National Cartographic System of Spain|https://api-processes.idee.es
 |National Cartographic System of Spain|https://api-maps.idee.es
+|National Cartographic System of Spain|https://api-coverages.idee.es
 |Norwegian Mapping Authority - DSM/DTM Coverages|https://ogcapitest.kartverket.no/geoe3/dem
 |Municipality of Rome Capital - Atlas of properties|https://geoportale.comune.roma.it/geoapi/, https://geoportale.comune.roma.it/mpic/#/viewer/openlayers/atlante (MapStore plugin)
 |Municipality of Rome Capital - Collections for National Interoperability Platform PDND|https://geoportale-preprod.comune.roma.it/pdnd/
