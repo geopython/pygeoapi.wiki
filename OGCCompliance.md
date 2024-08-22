@@ -47,7 +47,6 @@ The CITE instance runs with a specific setup in order to be tested against CITE,
 - Under the "Implementation under test" section
   - in "Tile Matrix Set Definition URI", enter `http://www.opengis.net/def/tilematrixset/OGC/1.0/WebMercatorQuad`
   - in "URL template", enter `https://example.org/collections/lakes/tiles/WebMercatorQuad/{tileMatrix}/{tileRow}/{tileCol}?f=mvt`
-    - COLLECTION is the name of your collection with tiles support
   - in "A valid tileMatrix numerical identifier", enter `0`
   - in "The minimum tile row number (minTileRow) for the tile matrix", enter `0`
   - in "The maximum tile row number (maxTileRow) for the tile matrix", enter `0`
