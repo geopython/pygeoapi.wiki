@@ -7,6 +7,7 @@ Meetings are open to anyone in the pygeoapi community or who is interested in py
 Meeting notes:
  
 > Note: list order is date descending
+- [2024-12-20](Meeting-2024-12-20)
 - [2024-11-22](Meeting-2024-11-22)
 - [2024-10-25](Meeting-2024-10-25)
 - [2024-09-27](Meeting-2024-09-27)
