@@ -22,3 +22,4 @@
 |Municipality of Rome Capital - Collections for National Interoperability Platform PDND|https://geoportale-preprod.comune.roma.it/pdnd/
 |Municipality of Rome Capital - Protected collections for National Interoperability Platform PDND|https://geoportale-preprod.comune.roma.it/protected-pdnd/
 |Geoscience Australia Linked Data Register|https://linkeddata.pid.geoscience.gov.au
+|OGC Code Sprint Tokyo 2025 OGC API Server - provided by GLODAL|(https://pygeoapi.glodal-inc.net/)
