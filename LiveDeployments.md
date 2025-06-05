@@ -24,3 +24,4 @@
 |Geoscience Australia Linked Data Register|https://linkeddata.pid.geoscience.gov.au
 |OGC Code Sprint Tokyo 2025 OGC API Server - provided by GLODAL|https://pygeoapi.glodal-inc.net/
 |OGC API Service from Direção-Geral do Território (DGT)|https://ogcapi.dgterritorio.gov.pt/
+|USGS Water Data observations|https://api.waterdata.usgs.gov/ogcapi/v0
