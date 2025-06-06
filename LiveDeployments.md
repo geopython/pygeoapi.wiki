@@ -25,3 +25,4 @@
 |OGC Code Sprint Tokyo 2025 OGC API Server - provided by GLODAL|https://pygeoapi.glodal-inc.net/
 |OGC API Service from Direção-Geral do Território (DGT)|https://ogcapi.dgterritorio.gov.pt/
 |USGS Water Data observations|https://api.waterdata.usgs.gov/ogcapi/v0
+|WMO WIS 2.0 Global Discovery Catalogue|https://wis2-gdc.weather.gc.ca
