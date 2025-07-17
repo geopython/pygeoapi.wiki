@@ -26,3 +26,4 @@
 |OGC API Service from Direção-Geral do Território (DGT)|https://ogcapi.dgterritorio.gov.pt/
 |USGS Water Data observations|https://api.waterdata.usgs.gov/ogcapi/v0
 |WMO WIS 2.0 Global Discovery Catalogue|https://wis2-gdc.weather.gc.ca
+|GéoSAS.fr|https://api.geosas.fr/rpg
