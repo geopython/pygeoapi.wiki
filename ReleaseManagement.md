@@ -162,7 +162,7 @@ https://pygeoapi.io
 - Email mailing list: 
 
 ```
-Subject: pygoeapi x.y.z released
+Subject: pygeoapi x.y.z released
 
 Body:
 
