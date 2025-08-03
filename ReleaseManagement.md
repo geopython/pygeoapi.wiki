@@ -180,9 +180,8 @@ https://pygeoapi.io
 
 ### Step 10
 
-- Tweet release from the [pygeoapi Twitter account](https://twitter.com/pygeoapi) with link to GitHub release
 - Toot notification from [pygeoapi Mastodon account](https://noc.social/@pygeoapi) with link to GitHub release
-
+- Tweet release from the [pygeoapi Twitter account](https://twitter.com/pygeoapi) with link to GitHub release
 - Update the [pygeoapi OSGeo project page](https://www.osgeo.org/projects/pygeoapi/) if features have been updated (i.e. new standard support, etc.)
 
 ### Step 11
