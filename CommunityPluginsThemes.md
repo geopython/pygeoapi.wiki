@@ -11,6 +11,7 @@ This page provides useful examples of pygeoapi plugins and themes implemented by
 [nldi_xstool](https://code.usgs.gov/wma/nhgf/toolsteam/nldi-xstool)|United States Geological Survey|Water data processing
 [pygeometa-plugin](https://geopython.github.io/pygeometa/pygeoapi-plugin)|pygeometa project|pygeometa as a service
 [cgs-plugins](https://pypi.org/project/pygeoapi-plugins/)|Center for Geospatial Solutions|pygeoapi feature and processes plugins
+[pgedr](https://pypi.org/project/pgedr)|Center for Geospatial Solutions|OGC Environmental Data Retrieval providers
 # Themes
 |Theme                                  | Organization/Project|Description                                                                                                    
 |-----------------------------------|---|--------------------------------------------------------------------------------------------------------
