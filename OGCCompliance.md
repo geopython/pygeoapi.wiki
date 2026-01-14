@@ -3,6 +3,10 @@
 This page provides information on pygeoapi's CITE demo, setup and testing instructions
 against the OGC Compliance Interoperability & Testing Evaluation (CITE) engine.
 
+# OGC Compliance product certification
+
+- 0.22.0 (2026-01-04): https://portal.ogc.org/public_ogc/compliance/product.php?pid=1872
+
 # OGC CITE resources
 
 - [Compliance Team Engine](http://cite.opengeospatial.org/teamengine)
