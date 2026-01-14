@@ -1,5 +1,7 @@
 # Overview
 
+<img src="https://portal.ogc.org/public_ogc/compliance/OGC_Certified_Badge.png" width="200">
+
 This page provides information on pygeoapi's CITE demo, setup and testing instructions
 against the OGC Compliance Interoperability & Testing Evaluation (CITE) engine.
 
