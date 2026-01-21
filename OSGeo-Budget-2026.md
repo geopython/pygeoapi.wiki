@@ -4,9 +4,9 @@ All amounts are in USD
 
 # Request
 
-Month/date: as an OSGeo Project, pygeoapi requests 4000 for 2026, to cover:
+Month/date: as an OSGeo Project, pygeoapi requests 3000 for 2026, to cover:
 
-- participation to code sprint(s): 3900
+- participation to code sprint(s): 2900
 - demo.pygeoapi.io hosting: 100
 
 # Allocation
