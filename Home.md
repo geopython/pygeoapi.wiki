@@ -11,7 +11,7 @@ Welcome to the pygeoapi wiki!
 * [Design](Design)
 * [Technical Infrastructure](TechnicalInfrastructure)
 * [Code development workflow](Code-development-workflow)
-* [Twitter account](TwitterAccount)
+* [Social media](SocialMedia)
 * [Abstract Submissions](AbstractSubmission)
 
 * [Google Summer of Code 2020](Soc---Google-of-summer-code-(2020))
