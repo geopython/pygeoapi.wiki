@@ -8,7 +8,7 @@ Meeting notes:
  
 > Note: list order is date descending
 - [2026-03-20](Meeting-2026-03-20)
-- [2026-02-06](Meeting-2026-02-06)
+- [2026-02-13](Meeting-2026-02-13)
 - [2026-01-09](Meeting-2026-01-09)
 - [2025-12-05](Meeting-2025-12-05)
 - [2025-10-31](Meeting-2025-10-31)
