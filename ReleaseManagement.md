@@ -19,7 +19,7 @@ Create a release tag against master:
 
 ```bash
 # in branch master
-git commit -m 'update release version' pygeoapi/__init__.py docs/source/conf.py debian/changelog
+git commit -m 'update release version' pygeoapi/__init__.py docs/source/conf.py
 git push origin master # or branch if releasing from a branch
 ```
 
@@ -181,7 +181,7 @@ https://pygeoapi.io
 ### Step 10
 
 - Toot release from [pygeoapi Mastodon account](https://noc.social/@pygeoapi) with link to GitHub release
-- Tweet release from the [pygeoapi Twitter account](https://twitter.com/pygeoapi) with link to GitHub release
+- ~Tweet release from the [pygeoapi Twitter account](https://twitter.com/pygeoapi) with link to GitHub release~
 - Send message of release to pygeoapi Gitter channel
 - Update the [pygeoapi OSGeo project page](https://www.osgeo.org/projects/pygeoapi/) if features have been updated (i.e. new standard support, etc.)
 
