@@ -14,7 +14,6 @@ Make sure the source passes GitHub Actions CI, OGC CITE tests and unit tests
 Create a release tag against master:
 
 - update desired branch with `x.y.z` in `pygeoapi/__init__.py` and `docs/source/conf.py`
-- update changelog information in `debian/changelog`
 - commit the above updates:
 
 ```bash
