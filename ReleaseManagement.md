@@ -19,7 +19,7 @@ Create a release tag against master:
 ```bash
 # in branch master
 git commit -m 'update release version' pygeoapi/__init__.py docs/source/conf.py
-git push origin master # or branch if releasing from a branch
+git push origin master  # or branch if releasing from a branch
 ```
 
 Release tags are in the format `x.y.z`
