@@ -55,16 +55,11 @@ twine upload dist/*
 ```
 
 #### Step 4
-Create Docker Image on DockerHub for release/tag (you'll need permission for that repo on DockerHub):
+Ensure Docker Image on DockerHub for release/tag (you'll need permission for that repo on DockerHub).
 
-* Go to [pygeoapi DockerHub Builds Page](https://hub.docker.com/repository/docker/geopython/pygeoapi/builds).
-* Press the blue button "Configure Automated Builds"
-* Under "Build Rules" press the '+' button
-* In new build rule choose: *Source Type* `tag` and fill-in new tag `x.y.z` in *Source* and *Docker Tag* columns
-* Disable toggle *Build Caching* in last column
-* Press the button *Save* (*Save and Build* will build **all** tagged Images!)
-* Press the button *Trigger Build*
-* Inspect the build progress (may take up to 15 mins!) on [builds](https://hub.docker.com/repository/docker/geopython/pygeoapi/builds)
+Docker images are [automatically](https://github.com/geopython/pygeoapi/blob/master/.github/workflows/containers.yml) built against master and release tags, deploying to [DockerHub](https://hub.docker.com/repository/docker/geopython/pygeoapi) and [GitHub Container Registry](https://github.com/geopython/pygeoapi/pkgs/container/pygeoapi).
+
+As part of the release process, ensure that the tag has been published to [DockerHub](https://hub.docker.com/repository/docker/geopython/pygeoapi/tags).  This process is started once the release tag is pushed to GitHub, and thus may take some time to complete.  Once the tag is visible on DockerHub, you may continue to Step 5.
 
 #### Step 5
 
