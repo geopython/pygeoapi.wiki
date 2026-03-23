@@ -13,6 +13,7 @@ Month/date: as an OSGeo Project, pygeoapi requests 3000 for 2026, to cover:
 Year/month: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2026#OSGeo_Projects) of 3000
 
 # Actual
-TBD
+- FOSS4G participation (workshop and presentation)
+  - 1706 (https://lists.osgeo.org/pipermail/pygeoapi/2026-March/000490.html)
 
-- **TOTAL: TBD/3000**
+- **TOTAL: 1706/3000**
