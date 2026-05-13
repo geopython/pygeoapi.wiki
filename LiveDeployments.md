@@ -1,30 +1,26 @@
-|Name                                  | URL                                                                                                    
-|--------------------------------------|--------------------------------------------------------------------------------------------------------
-|Meteorological Service of Canada Geospatial Web Services|https://api.weather.gc.ca|
-|Internet of Water|https://reference.geoconnex.us
-|eMOTIONAL Cities|https://emotional.byteroad.net
-|US Geoplatform.gov|https://geoapi.geoplatform.gov
-|GeoE3|https://geoe3.eu
-|British Geological Survey|https://ogcapi.bgs.ac.uk
-|WMO WIS 2.0 in a box|https://docs.wis2box.wis.wmo.int
-|River Runner|https://merit.internetofwater.app/?f=html
-|USGS Water Data|https://api.water.usgs.gov/
-|NGDI-20-60 OGC API Testbed Platform|https://ogc.heig-vd.ch/pygeoapi
-|WMO World Ozone and Ultraviolet Radiation Data Centre|https://api.woudc.org
-|ISPRA Italian Institute for Environmental Protection and Research | https://reporting.nnb.isprambiente.it/geoapi
-|National Cartographic System of Spain|https://api-features.idee.es
-|National Geographic Institute of Spain|https://api-features.ign.es
-|National Cartographic System of Spain|https://api-processes.idee.es
-|National Cartographic System of Spain|https://api-maps.idee.es
-|National Cartographic System of Spain|https://api-coverages.idee.es
-|Norwegian Mapping Authority - DSM/DTM Coverages|https://ogcapitest.kartverket.no/geoe3/dem
-|Municipality of Rome Capital - Atlas of properties|https://geoportale.comune.roma.it/geoapi/, https://geoportale.comune.roma.it/mpic/#/viewer/openlayers/atlante (MapStore plugin)
-|Municipality of Rome Capital - Collections for National Interoperability Platform PDND|https://geoportale-preprod.comune.roma.it/pdnd/
-|Municipality of Rome Capital - Protected collections for National Interoperability Platform PDND|https://geoportale-preprod.comune.roma.it/protected-pdnd/
-|Geoscience Australia Linked Data Register|https://linkeddata.pid.geoscience.gov.au
-|OGC Code Sprint Tokyo 2025 OGC API Server - provided by GLODAL|https://pygeoapi.glodal-inc.net/
-|OGC API Service from Direção-Geral do Território (DGT)|https://ogcapi.dgterritorio.gov.pt/
-|USGS Water Data observations|https://api.waterdata.usgs.gov/ogcapi/v0
-|WMO WIS 2.0 Global Discovery Catalogue|https://wis2-gdc.weather.gc.ca
-|WMO WIS 2.0 Global Replay|https://wis2-grep.weather.gc.ca
-|GéoSAS.fr|https://api.geosas.fr/rpg
+|Name                                  | URL  |Latitude|Longitude|                                                                                                  
+|--------------------------------------|--------------------------------------------------------------------------------------------------------|---|---|
+|Meteorological Service of Canada Geospatial Web Services|https://api.weather.gc.ca|45.42|-75.7003|
+|Internet of Water|https://reference.geoconnex.us|42.3736|-71.1097|
+|eMOTIONAL Cities|https://emotional.byteroad.net|38.7223|-9.1393|
+|US Geoplatform.gov|https://geoapi.geoplatform.gov|38.9073|-77.0369|
+|British Geological Survey|https://ogcapi.bgs.ac.uk|52.9540|-1.1550|
+|WMO WIS 2.0 in a box|https://docs.wis2box.wis.wmo.int|46.204391|-6.143158|
+|River Runner|https://merit.internetofwater.app|42.3736|-71.1097|
+|USGS Water Data|https://api.water.usgs.gov|43.0722|-89.4008|
+|WMO World Ozone and Ultraviolet Radiation Data Centre|https://api.woudc.org|43.6548|-79.3884|
+|National Cartographic System of Spain|https://api-features.idee.es|40.416775|-3.70379|
+|National Geographic Institute of Spain|https://api-features.ign.es|40.416775|-3.70379|
+|National Cartographic System of Spain|https://api-processes.idee.es|40.416775|-3.70379|
+|National Cartographic System of Spain|https://api-maps.idee.es|40.416775|-3.70379|
+|National Cartographic System of Spain|https://api-coverages.idee.es|40.416775|-3.70379|
+|Municipality of Rome Capital - Atlas of properties|https://geoportale.comune.roma.it/geoapi|41.90278|12.49637|
+|Municipality of Rome Capital - Collections for National Interoperability Platform PDND|https://geoportale-preprod.comune.roma.it/pdnd|41.90278|12.49637|
+|Municipality of Rome Capital - Protected collections for National Interoperability Platform PDND|https://geoportale-preprod.comune.roma.it/protected-pdnd|41.90278|12.49637|
+|Geoscience Australia Linked Data Register|https://linkeddata.pid.geoscience.gov.au|-35.2802|149.1310|
+|OGC Code Sprint Tokyo 2025 OGC API Server - provided by GLODAL|https://pygeoapi.glodal-inc.net|35.6895|139.6917|
+|OGC API Service from Direção-Geral do Território (DGT)|https://ogcapi.dgterritorio.gov.pt|38.7223|-9.1393|
+|USGS Water Data observations|https://api.waterdata.usgs.gov/ogcapi/v0|43.0722|-89.4008|
+|WMO WIS 2.0 Global Discovery Catalogue|https://wis2-gdc.weather.gc.ca|45.42|-75.7003|
+|WMO WIS 2.0 Global Replay|https://wis2-grep.weather.gc.ca|45.42|-75.7003|
+|GéoSAS.fr|https://api.geosas.fr/rpg|48.1173|-1.6778|
