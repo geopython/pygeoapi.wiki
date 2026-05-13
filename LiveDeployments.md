@@ -24,3 +24,4 @@
 |WMO WIS 2.0 Global Discovery Catalogue|https://wis2-gdc.weather.gc.ca|45.42|-75.7003|
 |WMO WIS 2.0 Global Replay|https://wis2-grep.weather.gc.ca|45.42|-75.7003|
 |GéoSAS.fr|https://api.geosas.fr/rpg|48.1173|-1.6778|
+|Geo-INQUIRE Saas WP5|https://voice.pi.ingv.it/geoinquire|43.71553206|10.40127259|
