@@ -1,6 +1,6 @@
 |Name                                  | URL  |Latitude|Longitude|                                                                                                  
 |--------------------------------------|--------------------------------------------------------------------------------------------------------|---|---|
-|Meteorological Service of Canada Geospatial Web Services|https://api.weather.gc.ca|45.42|-75.7003|
+|Meteorological Service of Canada Geospatial Web Services|https://api.weather.gc.ca|45.5016889|-73.567256|
 |Internet of Water|https://reference.geoconnex.us|42.3736|-71.1097|
 |eMOTIONAL Cities|https://emotional.byteroad.net|38.7223|-9.1393|
 |US Geoplatform.gov|https://geoapi.geoplatform.gov|38.9073|-77.0369|
