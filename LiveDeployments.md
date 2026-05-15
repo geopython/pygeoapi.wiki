@@ -25,3 +25,5 @@
 |WMO WIS 2.0 Global Replay|https://wis2-grep.weather.gc.ca|45.42|-75.7003|
 |GéoSAS.fr|https://api.geosas.fr/rpg|48.1173|-1.6778|
 |Geo-INQUIRE Saas WP5|https://voice.pi.ingv.it/geoinquire|43.71553206|10.40127259|
+|City of Athens, Greece|https://api.gis.cityofathens.gr/pygeoapi|37.9838|23.7275|
+|ESA EOEPCA|https://registration-api.develop.eoepca.org|41.8084|12.6761|
