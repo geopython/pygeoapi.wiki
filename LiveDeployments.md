@@ -8,7 +8,7 @@
 |WMO WIS 2.0 in a box|https://docs.wis2box.wis.wmo.int|46.204391|-6.143158|
 |River Runner|https://merit.internetofwater.app|42.3736|-71.1097|
 |USGS Water Data|https://api.water.usgs.gov|43.0722|-89.4008|
-|WMO World Ozone and Ultraviolet Radiation Data Centre|https://api.woudc.org|43.6548|-79.3884|
+|WMO World Ozone and Ultraviolet Radiation Data Centre (WOUDC)|https://api.woudc.org|43.6548|-79.3884|
 |National Cartographic System of Spain|https://api-features.idee.es|40.416775|-3.70379|
 |National Geographic Institute of Spain|https://api-features.ign.es|40.416775|-3.70379|
 |National Cartographic System of Spain|https://api-processes.idee.es|40.416775|-3.70379|
@@ -26,4 +26,4 @@
 |GéoSAS.fr|https://api.geosas.fr/rpg|48.1173|-1.6778|
 |Geo-INQUIRE Saas WP5|https://voice.pi.ingv.it/geoinquire|43.71553206|10.40127259|
 |Municipality of Athens, Greece|https://api.gis.cityofathens.gr/pygeoapi|37.9838|23.7275|
-|ESA EOEPCA|https://registration-api.develop.eoepca.org|41.8084|12.6761|
+|ESA Earth Observation Exploitation Platform Common Architecture (EOEPCA)|https://registration-api.develop.eoepca.org|41.8084|12.6761|
