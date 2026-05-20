@@ -27,3 +27,5 @@
 |Geo-INQUIRE Saas WP5|https://voice.pi.ingv.it/geoinquire|43.71553206|10.40127259|
 |Municipality of Athens, Greece|https://api.gis.cityofathens.gr/pygeoapi|37.9838|23.7275|
 |ESA Earth Observation Exploitation Platform Common Architecture (EOEPCA)|https://registration-api.develop.eoepca.org|41.8084|12.6761|
+|Municipality of Rostock (GDI.HRO) metadata catalog|https://geo.sv.rostock.de/metadata|54.0924|12.0991|
+|Municipality of Rostock (GDI.HRO) service catalog|https://geo.sv.rostock.de/service/ogcapi|54.0924|12.0991|
