@@ -29,3 +29,4 @@
 |27|ESA Earth Observation Exploitation Platform Common Architecture (EOEPCA)|https://registration-api.develop.eoepca.org|41.8084|12.6761|
 |28|Municipality of Rostock (GDI.HRO) metadata catalog|https://geo.sv.rostock.de/metadata|54.0924|12.0991|
 |29|Municipality of Rostock (GDI.HRO) service catalog|https://geo.sv.rostock.de/service/ogcapi|54.0924|12.0991|
+|30|Foundation for Ecological Security (FES), India|https://catalog1.indiaobservatory.org.in|22.5304|72.9768|
