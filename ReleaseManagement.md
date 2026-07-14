@@ -104,7 +104,7 @@ Create a release on GitHub.
 - Go to https://github.com/geopython/pygeoapi/releases
 - Click 'Draft a new release'
 - Under 'Tag Version' add the relevant release tag (x.y.z)
-- Release title should be `pygeoapi x.y.z`
+- Release title should be `x.y.z`
 - Release description should be per below:
 
 ```
