@@ -34,8 +34,6 @@ git push --tags
 If a stable branch is required:
 ```bash
 git checkout -b x.y
-vi requirements.txt  # pin requirements in requirements.txt as per RFC2
-git commit -m 'pin requirements to stable branch' requirements.txt
 git push x.y
 ```
 
