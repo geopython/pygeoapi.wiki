@@ -14,7 +14,7 @@ This page provides useful examples of pygeoapi plugins and themes implemented by
 [pgedr](https://pypi.org/project/pgedr)|Center for Geospatial Solutions|OGC Environmental Data Retrieval providers
 [ingv-pygeoapi-process-plugins](https://github.com/francescoingv/ingv-pygeoapi-process-plugins)|Istituto Nazionale di Geofisica e Vulcanologia (INGV)|plugins extending pygeoapi to expose scientific processing services compliant with OGC API - Processes
 [pywcmp-plugin](https://github.com/World-Meteorological-Organization/pywcmp)|Worls Meteorological Organization|WMO Core Metadata Profile (wcmp2) validation and quality assessment as a service
-|[pygeoapi-wms-api-plugin](https://github.com/tomkralidis/pygeoapi-wms-api-plugin)|Tom Kralidis|API plugin for WMS 1.3.0 support
+|[pygeoapi-wms-api-plugin](https://github.com/geopython/pygeoapi-wms-api-plugin)|Tom Kralidis|API plugin for WMS 1.3.0 support
 |[pygeoapi - kubernetes manager](https://github.com/52North/pygeoapi_k8s-manager) | 52°North Spatial Information Research GmbH | Kubernetes job manager to separate process management from execution |
 
 
