@@ -16,6 +16,7 @@ This page provides useful examples of pygeoapi plugins and themes implemented by
 [pywcmp-plugin](https://github.com/World-Meteorological-Organization/pywcmp)|Worls Meteorological Organization|WMO Core Metadata Profile (wcmp2) validation and quality assessment as a service
 |[pygeoapi-wms-api-plugin](https://github.com/geopython/pygeoapi-wms-api-plugin)|Tom Kralidis|API plugin for WMS 1.3.0 support
 |[pygeoapi - kubernetes manager](https://github.com/52North/pygeoapi_k8s-manager) | 52°North Spatial Information Research GmbH | Kubernetes job manager to separate process management from execution |
+[pygeoapi-yaml](https://github.com/alexandreleroux/pygeoapi-yaml)|Alexandre Leroux|feature provider for YAML files (lists of records, or GeoJSON written in YAML)
 
 
 # Themes
