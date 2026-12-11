@@ -30,5 +30,5 @@
 |28|Municipality of Rostock (GDI.HRO) metadata catalog|https://geo.sv.rostock.de/metadata|54.0924|12.0991|
 |29|Municipality of Rostock (GDI.HRO) service catalog|https://geo.sv.rostock.de/service/ogcapi|54.0924|12.0991|
 |30|Foundation for Ecological Security (FES), India|https://catalog1.indiaobservatory.org.in|22.5304|72.9768|
-|31|Marine Geospatial Data (IH), Portugal|https://ogcapi.hidrografico.pt/|38.708508|-9.159756|
-|32|National Laboratory of Energy and Geology, P.I., Portugal|https://ogcapi.lneg.pt/|38.731745|:-9.211460|
+|31|Marine Geospatial Data (IH), Portugal|https://ogcapi.hidrografico.pt|38.708508|-9.159756|
+|32|National Laboratory of Energy and Geology, P.I., Portugal|https://ogcapi.lneg.pt|38.731745|-9.211460|
