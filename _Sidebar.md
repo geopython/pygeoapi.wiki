@@ -1,4 +1,6 @@
-[![DOI](https://zenodo.org/badge/121585259.svg)](https://zenodo.org/badge/latestdoi/121585259)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.5999665-blue.svg)](https://doi.org/10.5281/zenodo.5999665)
+
+[![not by AI](notbyai.svg)](https://notbyai.fyi)
 
 [![Certified OGC Compliant](https://portal.ogc.org/public_ogc/compliance/OGC_Certified_Badge.png)](https://github.com/geopython/pygeoapi/wiki/OGCCompliance)
 
