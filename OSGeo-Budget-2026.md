@@ -15,5 +15,6 @@ Year/month: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_B
 # Actual
 - FOSS4G participation (workshop and presentation)
   - 2238 (https://lists.osgeo.org/pipermail/pygeoapi/2026-March/000490.html)
+- demo.pygeoapi.io hosting: 100
 
-- **TOTAL: 2238/3000**
+- **TOTAL: 2338/3000**
